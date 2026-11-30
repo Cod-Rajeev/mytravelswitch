@@ -1,12 +1,8 @@
 "use strict";
 
-function mountFloatingWhatsApp() {
-  let whatsappContainer = document.getElementById("floting-whatsapp");
-  if (!whatsappContainer) {
-    whatsappContainer = document.createElement("div");
-    whatsappContainer.id = "floting-whatsapp";
-    document.body.appendChild(whatsappContainer);
-  }
+document.addEventListener("DOMContentLoaded", () => {
+  const whatsappContainer = document.getElementById("floting-whatsapp");
+  if (!whatsappContainer) return;
 
   whatsappContainer.innerHTML = `
         <a
@@ -37,10 +33,4 @@ function mountFloatingWhatsApp() {
         `;
     document.head.appendChild(style);
   }
-}
-
-if (document.readyState === "loading") {
-  document.addEventListener("DOMContentLoaded", mountFloatingWhatsApp, { once: true });
-} else {
-  mountFloatingWhatsApp();
-}
+});
