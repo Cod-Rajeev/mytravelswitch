@@ -7,40 +7,174 @@ const kashmirPackages = {
     title: "Best of Kashmir | FREE Shikara Ride",
     price: "INR 15,000",
     duration: "5 Nights / 6 Days",
-    image: "/images/kashmir/kashmir-hero.png",
+    image: "/images/kashmir/best-kashmir.jpg",
     description: [
       "Best of Kashmir with FREE Shikara Ride",
       "Experience Kashmir's lakes, valleys and snow destinations on this 5-night, 6-day journey from Delhi.",
-      "The package combines Srinagar, Sonamarg, Gulmarg and Pahalgam with private transfers and sightseeing."
+      "The package combines Srinagar, Sonamarg, Gulmarg and Pahalgam with private transfers and sightseeing.",
     ],
-    highlights: ["FREE Shikara ride on Dal Lake", "Sonamarg excursion", "Gulmarg Gondola and snow activities", "Pahalgam valleys", "Mughal Gardens", "Private transfers", "Hotel or houseboat stay"],
+    highlights: [
+      "FREE Shikara ride on Dal Lake",
+      "Sonamarg excursion",
+      "Gulmarg Gondola and snow activities",
+      "Pahalgam valleys",
+      "Mughal Gardens",
+      "Private transfers",
+      "Hotel or houseboat stay",
+    ],
     itinerary: [
-      {day:"Day 1",title:"Arrival in Srinagar and Shikara Ride",details:["Meet and greet at Srinagar Airport","Transfer to hotel or houseboat","FREE Shikara ride on Dal Lake","Dinner and overnight stay in Srinagar"]},
-      {day:"Day 2",title:"Sonamarg Excursion",details:["Breakfast at hotel","Full-day excursion to Sonamarg","Optional pony ride to Thajiwas Glacier","Return to Srinagar"]},
-      {day:"Day 3",title:"Srinagar to Gulmarg",details:["Drive to Gulmarg","Enjoy the Gulmarg Gondola","Seasonal snow activities","Dinner and overnight stay"]},
-      {day:"Day 4",title:"Gulmarg to Pahalgam",details:["Drive to Pahalgam","Visit saffron fields and Awantipura ruins","Optional Aru and Betaab Valley sightseeing","Overnight stay in Pahalgam"]},
-      {day:"Day 5",title:"Srinagar and Local Sightseeing",details:["Return to Srinagar","Visit Nishat Bagh, Shalimar Bagh and Chashme Shahi","Visit Jamia Masjid and Hazratbal Shrine","Explore local markets"]},
-      {day:"Day 6",title:"Departure from Srinagar",details:["Breakfast and check-out","Transfer to Srinagar Airport","End of journey"]}
+      {
+        day: "Day 1",
+        title: "Arrival in Srinagar and Shikara Ride",
+        details: [
+          "Meet and greet at Srinagar Airport",
+          "Transfer to hotel or houseboat",
+          "FREE Shikara ride on Dal Lake",
+          "Dinner and overnight stay in Srinagar",
+        ],
+      },
+      {
+        day: "Day 2",
+        title: "Sonamarg Excursion",
+        details: [
+          "Breakfast at hotel",
+          "Full-day excursion to Sonamarg",
+          "Optional pony ride to Thajiwas Glacier",
+          "Return to Srinagar",
+        ],
+      },
+      {
+        day: "Day 3",
+        title: "Srinagar to Gulmarg",
+        details: [
+          "Drive to Gulmarg",
+          "Enjoy the Gulmarg Gondola",
+          "Seasonal snow activities",
+          "Dinner and overnight stay",
+        ],
+      },
+      {
+        day: "Day 4",
+        title: "Gulmarg to Pahalgam",
+        details: [
+          "Drive to Pahalgam",
+          "Visit saffron fields and Awantipura ruins",
+          "Optional Aru and Betaab Valley sightseeing",
+          "Overnight stay in Pahalgam",
+        ],
+      },
+      {
+        day: "Day 5",
+        title: "Srinagar and Local Sightseeing",
+        details: [
+          "Return to Srinagar",
+          "Visit Nishat Bagh, Shalimar Bagh and Chashme Shahi",
+          "Visit Jamia Masjid and Hazratbal Shrine",
+          "Explore local markets",
+        ],
+      },
+      {
+        day: "Day 6",
+        title: "Departure from Srinagar",
+        details: [
+          "Breakfast and check-out",
+          "Transfer to Srinagar Airport",
+          "End of journey",
+        ],
+      },
     ],
-    inclusions:["5 nights hotel or houseboat accommodation","Daily breakfast and dinner","FREE Shikara ride on Dal Lake","Private transfers and sightseeing","Professional travel support"],
-    exclusions:["Flight or train fare","Gondola ride charges","Pony rides and adventure activities","Entry fees","Personal expenses","Travel insurance"]
+    inclusions: [
+      "5 nights hotel or houseboat accommodation",
+      "Daily breakfast and dinner",
+      "FREE Shikara ride on Dal Lake",
+      "Private transfers and sightseeing",
+      "Professional travel support",
+    ],
+    exclusions: [
+      "Flight or train fare",
+      "Gondola ride charges",
+      "Pony rides and adventure activities",
+      "Entry fees",
+      "Personal expenses",
+      "Travel insurance",
+    ],
   },
   "kashmir-getaway": {
-    title:"Getaway to Kashmir Tour Package",
-    price:"INR 16,000",
-    duration:"3 Nights / 4 Days",
-    image:"/images/kashmir/kashmir-hero.png",
-    description:["Getaway to Kashmir Tour Package","A short 3-night Kashmir escape covering Srinagar, Gulmarg and Pahalgam.","Enjoy a Shikara ride, mountain excursions and private transfers."],
-    highlights:["Dal Lake Shikara ride","Gulmarg excursion","Gondola ride option","Pahalgam excursion","Saffron fields","Avantipur ruins","Private vehicle"],
-    itinerary:[
-      {day:"Day 1",title:"Arrival in Srinagar",details:["Arrival at Srinagar Airport","Transfer and hotel or houseboat check-in","Shikara ride on Dal Lake","Evening at leisure"]},
-      {day:"Day 2",title:"Gulmarg Excursion",details:["Breakfast at hotel","Drive to Gulmarg","Visit scenic meadows","Optional Gondola ride to Khilanmarg","Return to Srinagar"]},
-      {day:"Day 3",title:"Pahalgam Excursion",details:["Breakfast and drive to Pahalgam","Visit saffron fields and Avantipur ruins","Optional horse riding or Aru and Betaab Valley","Return to Srinagar"]},
-      {day:"Day 4",title:"Departure",details:["Breakfast and check-out","Transfer to Srinagar Airport","End of trip"]}
+    title: "Getaway to Kashmir Tour Package",
+    price: "INR 16,000",
+    duration: "3 Nights / 4 Days",
+    image: "/images/kashmir/kashmir-getaway.jpg",
+    description: [
+      "Getaway to Kashmir Tour Package",
+      "A short 3-night Kashmir escape covering Srinagar, Gulmarg and Pahalgam.",
+      "Enjoy a Shikara ride, mountain excursions and private transfers.",
     ],
-    inclusions:["3 nights hotel or houseboat accommodation","Daily breakfast and dinner","Private transfers and sightseeing","Shikara ride on Dal Lake","Applicable taxes"],
-    exclusions:["Airfare or train fare","Gondola ride charges","Monument and park entry fees","Personal expenses","Any service not mentioned"]
-  }
+    highlights: [
+      "Dal Lake Shikara ride",
+      "Gulmarg excursion",
+      "Gondola ride option",
+      "Pahalgam excursion",
+      "Saffron fields",
+      "Avantipur ruins",
+      "Private vehicle",
+    ],
+    itinerary: [
+      {
+        day: "Day 1",
+        title: "Arrival in Srinagar",
+        details: [
+          "Arrival at Srinagar Airport",
+          "Transfer and hotel or houseboat check-in",
+          "Shikara ride on Dal Lake",
+          "Evening at leisure",
+        ],
+      },
+      {
+        day: "Day 2",
+        title: "Gulmarg Excursion",
+        details: [
+          "Breakfast at hotel",
+          "Drive to Gulmarg",
+          "Visit scenic meadows",
+          "Optional Gondola ride to Khilanmarg",
+          "Return to Srinagar",
+        ],
+      },
+      {
+        day: "Day 3",
+        title: "Pahalgam Excursion",
+        details: [
+          "Breakfast and drive to Pahalgam",
+          "Visit saffron fields and Avantipur ruins",
+          "Optional horse riding or Aru and Betaab Valley",
+          "Return to Srinagar",
+        ],
+      },
+      {
+        day: "Day 4",
+        title: "Departure",
+        details: [
+          "Breakfast and check-out",
+          "Transfer to Srinagar Airport",
+          "End of trip",
+        ],
+      },
+    ],
+    inclusions: [
+      "3 nights hotel or houseboat accommodation",
+      "Daily breakfast and dinner",
+      "Private transfers and sightseeing",
+      "Shikara ride on Dal Lake",
+      "Applicable taxes",
+    ],
+    exclusions: [
+      "Airfare or train fare",
+      "Gondola ride charges",
+      "Monument and park entry fees",
+      "Personal expenses",
+      "Any service not mentioned",
+    ],
+  },
 };
 
 function createElement(tag,className,text="") {
