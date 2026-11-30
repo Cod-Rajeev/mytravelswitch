@@ -26,12 +26,24 @@ async function loadFooter() {
   }
 }
 
+function loadFloatingWhatsApp() {
+  if (document.getElementById("floatingWhatsAppScript")) {
+    return;
+  }
+
+  const script = document.createElement("script");
+  script.id = "floatingWhatsAppScript";
+  script.src = "/js/floting-whatsapp.js";
+  document.body.appendChild(script);
+}
+
 /* =========================================================
    START FOOTER
 ========================================================= */
 
 document.addEventListener("DOMContentLoaded", function () {
   loadFooter();
+  loadFloatingWhatsApp();
 });
 
 // <!-- =========================================================
