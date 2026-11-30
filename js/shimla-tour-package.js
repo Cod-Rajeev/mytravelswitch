@@ -7,11 +7,11 @@ const shimlaPackages = {
     title: "Best Shimla Manali Tour Package",
     price: "INR 12,999",
     duration: "4 Nights / 5 Days",
-    image: "/images/shimla/shimla-hero.png",
+    image: "/images/shimla/best-shimla-manali.jpg",
     description: [
       "Best Shimla Manali Tour Package",
       "Explore Shimla and Manali on a scenic 4-night, 5-day Himachal holiday.",
-      "The itinerary includes Kufri, Kullu Valley, Pandoh Dam, Manali sightseeing and Solang Valley."
+      "The itinerary includes Kufri, Kullu Valley, Pandoh Dam, Manali sightseeing and Solang Valley.",
     ],
     highlights: [
       "Two nights in Shimla",
@@ -21,18 +21,78 @@ const shimlaPackages = {
       "Kullu Valley",
       "Manali local sightseeing",
       "Solang Valley",
-      "Private transfers"
+      "Private transfers",
     ],
     itinerary: [
-      {day:"Day 1",title:"Delhi to Shimla",details:["Depart Delhi early morning by private cab or Volvo","Enjoy scenic views of the Shivalik Hills","Check-in at the hotel","Evening at leisure and overnight stay"]},
-      {day:"Day 2",title:"Shimla Local Sightseeing and Kufri",details:["Excursion to Kufri","Visit Himalayan Nature Park","Optional horse riding","Visit The Ridge, Mall Road, Christ Church and Jakhoo Temple","Overnight stay in Shimla"]},
-      {day:"Day 3",title:"Shimla to Manali via Kullu",details:["After breakfast, drive to Manali","En route visit Pandoh Dam","Visit Sundernagar Lake and Kullu Valley","Optional river rafting","Overnight stay in Manali"]},
-      {day:"Day 4",title:"Manali Local Sightseeing",details:["Visit Hadimba Devi Temple","Visit Manu Temple and Vashisht Hot Springs","Visit Tibetan Monastery and Van Vihar","Evening at Mall Road","Overnight stay in Manali"]},
-      {day:"Day 5",title:"Solang Valley and Departure",details:["After breakfast, visit Solang Valley","Optional paragliding, zorbing and ropeway rides","Return to the hotel","Check-out and depart for Delhi"]}
+      {
+        day: "Day 1",
+        title: "Delhi to Shimla",
+        details: [
+          "Depart Delhi early morning by private cab or Volvo",
+          "Enjoy scenic views of the Shivalik Hills",
+          "Check-in at the hotel",
+          "Evening at leisure and overnight stay",
+        ],
+      },
+      {
+        day: "Day 2",
+        title: "Shimla Local Sightseeing and Kufri",
+        details: [
+          "Excursion to Kufri",
+          "Visit Himalayan Nature Park",
+          "Optional horse riding",
+          "Visit The Ridge, Mall Road, Christ Church and Jakhoo Temple",
+          "Overnight stay in Shimla",
+        ],
+      },
+      {
+        day: "Day 3",
+        title: "Shimla to Manali via Kullu",
+        details: [
+          "After breakfast, drive to Manali",
+          "En route visit Pandoh Dam",
+          "Visit Sundernagar Lake and Kullu Valley",
+          "Optional river rafting",
+          "Overnight stay in Manali",
+        ],
+      },
+      {
+        day: "Day 4",
+        title: "Manali Local Sightseeing",
+        details: [
+          "Visit Hadimba Devi Temple",
+          "Visit Manu Temple and Vashisht Hot Springs",
+          "Visit Tibetan Monastery and Van Vihar",
+          "Evening at Mall Road",
+          "Overnight stay in Manali",
+        ],
+      },
+      {
+        day: "Day 5",
+        title: "Solang Valley and Departure",
+        details: [
+          "After breakfast, visit Solang Valley",
+          "Optional paragliding, zorbing and ropeway rides",
+          "Return to the hotel",
+          "Check-out and depart for Delhi",
+        ],
+      },
     ],
-    inclusions:["4 nights accommodation","2 nights in Shimla and 2 nights in Manali","Daily breakfast and dinner","Private vehicle for transfers and sightseeing","Applicable taxes"],
-    exclusions:["Airfare or train fare","Adventure activity charges","Monument and park entry fees","Personal expenses","Services not mentioned"]
-  }
+    inclusions: [
+      "4 nights accommodation",
+      "2 nights in Shimla and 2 nights in Manali",
+      "Daily breakfast and dinner",
+      "Private vehicle for transfers and sightseeing",
+      "Applicable taxes",
+    ],
+    exclusions: [
+      "Airfare or train fare",
+      "Adventure activity charges",
+      "Monument and park entry fees",
+      "Personal expenses",
+      "Services not mentioned",
+    ],
+  },
 };
 
 function createElement(tag,className,text="") {
