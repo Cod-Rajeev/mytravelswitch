@@ -722,14 +722,26 @@
   .min-h-72 {
     min-height: calc(var(--spacing) * 72);
   }
+  .min-h-\[72\] {
+    min-height: 72;
+  }
   .min-h-\[72px\] {
     min-height: 72px;
   }
   .min-h-\[270px\] {
     min-height: 270px;
   }
+  .min-h-\[350px\] {
+    min-height: 350px;
+  }
+  .min-h-\[450px\] {
+    min-height: 450px;
+  }
   .min-h-\[545px\] {
     min-height: 545px;
+  }
+  .min-h-\[550px\] {
+    min-height: 550px;
   }
   .w-1 {
     width: var(--spacing);

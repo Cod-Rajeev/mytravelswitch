@@ -2,21 +2,115 @@
 
 const THAILAND_WHATSAPP="918460188483";
 
-const thailandPackages={
-"trendy-thailand":{
-title:"Trendy Thailand Tour Package",price:"INR 32,000",duration:"5 Nights / 6 Days",image:"/images/tours-packages/thailand.avif",
-description:["Trendy Thailand Tour Package – 5 Nights / 6 Days","A Bangkok and Pattaya package featuring Coral Island, Alcazar Cabaret, temples, Safari World and floating market experiences.","Stay in 3-star or 4-star hotels with daily breakfast and guided transfers."],
-highlights:["Bangkok and Pattaya combo","Coral Island speedboat tour","Alcazar Cabaret Show","Wat Pho and Wat Arun","Safari World and Marine Park","Floating market","Shopping streets","Visa assistance"],
-itinerary:[
-{day:"Day 1",title:"Bangkok to Pattaya",details:["Arrival at Bangkok Suvarnabhumi Airport","Meet local tour representative","Private transfer to Pattaya","Hotel check-in and leisure","Overnight in Pattaya"]},
-{day:"Day 2",title:"Coral Island and Alcazar Show",details:["Breakfast at hotel","Speedboat ride to Coral Island","Swimming and snorkeling","Local Indian or Thai lunch","Evening Alcazar Cabaret Show","Overnight in Pattaya"]},
-{day:"Day 3",title:"Pattaya to Bangkok",details:["Breakfast and hotel check-out","Transfer to Bangkok","Visit Wat Arun","Visit Wat Pho","Hotel check-in","Shopping or leisure"]},
-{day:"Day 4",title:"Safari World and Marine Park",details:["Breakfast at hotel","Full-day Safari World and Marine Park tour","Watch animal and dolphin shows","Buffet lunch","Return to hotel"]},
-{day:"Day 5",title:"Floating Market and Shopping",details:["Breakfast at hotel","Visit Damnoen Saduak Floating Market","Explore crafts and street food","Shopping at MBK, Siam Paragon or Indra Market","Overnight in Bangkok"]},
-{day:"Day 6",title:"Departure",details:["Breakfast and check-out","Airport transfer","Departure for India"]}
-],
-inclusions:["3-star or 4-star hotel accommodation","Daily breakfast","Two lunches","Airport and city transfers","Coral Island and Alcazar entry","Safari World and Marine Park","Floating market tour","Sightseeing guide","Visa assistance"],
-exclusions:["International airfare","Thailand visa fees unless confirmed","Travel insurance","Personal expenses","Optional nightlife or massage","Meals not mentioned"]}
+const thailandPackages = {
+  "trendy-thailand": {
+    title: "Trendy Thailand Tour Package",
+    price: "INR 32,000",
+    duration: "5 Nights / 6 Days",
+    image: "/images/thailand/trendy-thailand.jpg",
+    description: [
+      "Trendy Thailand Tour Package – 5 Nights / 6 Days",
+      "A Bangkok and Pattaya package featuring Coral Island, Alcazar Cabaret, temples, Safari World and floating market experiences.",
+      "Stay in 3-star or 4-star hotels with daily breakfast and guided transfers.",
+    ],
+    highlights: [
+      "Bangkok and Pattaya combo",
+      "Coral Island speedboat tour",
+      "Alcazar Cabaret Show",
+      "Wat Pho and Wat Arun",
+      "Safari World and Marine Park",
+      "Floating market",
+      "Shopping streets",
+      "Visa assistance",
+    ],
+    itinerary: [
+      {
+        day: "Day 1",
+        title: "Bangkok to Pattaya",
+        details: [
+          "Arrival at Bangkok Suvarnabhumi Airport",
+          "Meet local tour representative",
+          "Private transfer to Pattaya",
+          "Hotel check-in and leisure",
+          "Overnight in Pattaya",
+        ],
+      },
+      {
+        day: "Day 2",
+        title: "Coral Island and Alcazar Show",
+        details: [
+          "Breakfast at hotel",
+          "Speedboat ride to Coral Island",
+          "Swimming and snorkeling",
+          "Local Indian or Thai lunch",
+          "Evening Alcazar Cabaret Show",
+          "Overnight in Pattaya",
+        ],
+      },
+      {
+        day: "Day 3",
+        title: "Pattaya to Bangkok",
+        details: [
+          "Breakfast and hotel check-out",
+          "Transfer to Bangkok",
+          "Visit Wat Arun",
+          "Visit Wat Pho",
+          "Hotel check-in",
+          "Shopping or leisure",
+        ],
+      },
+      {
+        day: "Day 4",
+        title: "Safari World and Marine Park",
+        details: [
+          "Breakfast at hotel",
+          "Full-day Safari World and Marine Park tour",
+          "Watch animal and dolphin shows",
+          "Buffet lunch",
+          "Return to hotel",
+        ],
+      },
+      {
+        day: "Day 5",
+        title: "Floating Market and Shopping",
+        details: [
+          "Breakfast at hotel",
+          "Visit Damnoen Saduak Floating Market",
+          "Explore crafts and street food",
+          "Shopping at MBK, Siam Paragon or Indra Market",
+          "Overnight in Bangkok",
+        ],
+      },
+      {
+        day: "Day 6",
+        title: "Departure",
+        details: [
+          "Breakfast and check-out",
+          "Airport transfer",
+          "Departure for India",
+        ],
+      },
+    ],
+    inclusions: [
+      "3-star or 4-star hotel accommodation",
+      "Daily breakfast",
+      "Two lunches",
+      "Airport and city transfers",
+      "Coral Island and Alcazar entry",
+      "Safari World and Marine Park",
+      "Floating market tour",
+      "Sightseeing guide",
+      "Visa assistance",
+    ],
+    exclusions: [
+      "International airfare",
+      "Thailand visa fees unless confirmed",
+      "Travel insurance",
+      "Personal expenses",
+      "Optional nightlife or massage",
+      "Meals not mentioned",
+    ],
+  },
 };
 
 function createElement(tag,className,text=""){const el=document.createElement(tag);if(className)el.className=className;if(text)el.textContent=text;return el;}
