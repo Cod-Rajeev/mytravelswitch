@@ -3515,6 +3515,9 @@
     .md\:bottom-10 {
       bottom: calc(var(--spacing) * 10);
     }
+    .md\:mt-1 {
+      margin-top: var(--spacing);
+    }
     .md\:mt-3 {
       margin-top: calc(var(--spacing) * 3);
     }
@@ -3592,6 +3595,9 @@
     }
     .md\:gap-9 {
       gap: calc(var(--spacing) * 9);
+    }
+    .md\:p-4 {
+      padding: calc(var(--spacing) * 4);
     }
     .md\:px-5 {
       padding-inline: calc(var(--spacing) * 5);
