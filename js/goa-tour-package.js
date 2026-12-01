@@ -2,20 +2,96 @@
 
 const GOA_WHATSAPP="918460188483";
 
-const goaPackages={
-"goa-family":{
-title:"Best Goa Family Tour Package",price:"INR 19,999",duration:"6 Nights / 7 Days",image:"/images/tours-packages/goa.avif",
-description:["Best Goa Family Tour Package","A family holiday in Goa with beach leisure, North and South Goa sightseeing and optional activities.","A general 4-night, 5-day itinerary is provided below and can be customized by the travel team."],
-highlights:["North Goa beaches","Fort Aguada","Calangute and Baga","Anjuna Beach","South Goa temples","Old Goa churches","Colva Beach","Optional water sports and river cruise"],
-itinerary:[
-{day:"Day 1",title:"Arrival in Goa",details:["Arrival and airport or railway station transfer","Hotel check-in","Evening at leisure","Explore nearby beaches or local markets"]},
-{day:"Day 2",title:"North Goa Sightseeing",details:["Visit Calangute Beach","Visit Baga Beach","Explore Anjuna Beach","Visit Fort Aguada","Optional water sports"]},
-{day:"Day 3",title:"South Goa Exploration",details:["Visit Shri Manguesh Temple","Visit Shri Shantadurga Temple","Explore Basilica of Bom Jesus","Visit Se Cathedral","Relax at Colva Beach"]},
-{day:"Day 4",title:"Leisure Day",details:["Optional water sports","Optional spice plantation tour","Optional river cruise","Free time for family activities"]},
-{day:"Day 5",title:"Departure",details:["Breakfast and hotel check-out","Airport or railway station transfer","Journey back home"]}
-],
-inclusions:["Hotel accommodation","North and South Goa sightseeing","Private or shared transfers","Breakfast","Applicable taxes"],
-exclusions:["Airfare or train fare","Personal expenses","Entry fees","Water sports","Spice plantation and river cruise","Any service not mentioned"]}
+const goaPackages = {
+  "goa-family": {
+    title: "Best Goa Family Tour Package",
+    price: "INR 19,999",
+    duration: "6 Nights / 7 Days",
+    image: "/images/goa/goa-family.jpg",
+    description: [
+      "Best Goa Family Tour Package",
+      "A family holiday in Goa with beach leisure, North and South Goa sightseeing and optional activities.",
+      "A general 4-night, 5-day itinerary is provided below and can be customized by the travel team.",
+    ],
+    highlights: [
+      "North Goa beaches",
+      "Fort Aguada",
+      "Calangute and Baga",
+      "Anjuna Beach",
+      "South Goa temples",
+      "Old Goa churches",
+      "Colva Beach",
+      "Optional water sports and river cruise",
+    ],
+    itinerary: [
+      {
+        day: "Day 1",
+        title: "Arrival in Goa",
+        details: [
+          "Arrival and airport or railway station transfer",
+          "Hotel check-in",
+          "Evening at leisure",
+          "Explore nearby beaches or local markets",
+        ],
+      },
+      {
+        day: "Day 2",
+        title: "North Goa Sightseeing",
+        details: [
+          "Visit Calangute Beach",
+          "Visit Baga Beach",
+          "Explore Anjuna Beach",
+          "Visit Fort Aguada",
+          "Optional water sports",
+        ],
+      },
+      {
+        day: "Day 3",
+        title: "South Goa Exploration",
+        details: [
+          "Visit Shri Manguesh Temple",
+          "Visit Shri Shantadurga Temple",
+          "Explore Basilica of Bom Jesus",
+          "Visit Se Cathedral",
+          "Relax at Colva Beach",
+        ],
+      },
+      {
+        day: "Day 4",
+        title: "Leisure Day",
+        details: [
+          "Optional water sports",
+          "Optional spice plantation tour",
+          "Optional river cruise",
+          "Free time for family activities",
+        ],
+      },
+      {
+        day: "Day 5",
+        title: "Departure",
+        details: [
+          "Breakfast and hotel check-out",
+          "Airport or railway station transfer",
+          "Journey back home",
+        ],
+      },
+    ],
+    inclusions: [
+      "Hotel accommodation",
+      "North and South Goa sightseeing",
+      "Private or shared transfers",
+      "Breakfast",
+      "Applicable taxes",
+    ],
+    exclusions: [
+      "Airfare or train fare",
+      "Personal expenses",
+      "Entry fees",
+      "Water sports",
+      "Spice plantation and river cruise",
+      "Any service not mentioned",
+    ],
+  },
 };
 
 function createElement(tag,className,text=""){const el=document.createElement(tag);if(className)el.className=className;if(text)el.textContent=text;return el;}
