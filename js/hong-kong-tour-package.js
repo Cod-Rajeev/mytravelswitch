@@ -2,96 +2,96 @@
 
 const HONG_KONG_WHATSAPP = "918460188483";
 const hongKongPackages = {
-    "hong-kong-family-disneyland": {
-        title: "Hong Kong Family Tour Package with Disneyland Stay",
-        price: "INR 45,999",
-        duration: "5 Nights / 6 Days",
-        image: "/images/tours-packages/hong-kong.avif",
-        description: [
-            "Experience Hong Kong with your family, combining city sightseeing, Ocean Park and two magical days at Disneyland.",
-            "Stay for three nights in Hong Kong city and two nights at a Disneyland hotel, with daily breakfast and private transfers."
+  "hong-kong-family-disneyland": {
+    title: "Hong Kong Family Tour Package with Disneyland Stay",
+    price: "INR 45,999",
+    duration: "5 Nights / 6 Days",
+    image: "/images/hong-kong/hong-kong-family-disneyland.jpg",
+    description: [
+      "Experience Hong Kong with your family, combining city sightseeing, Ocean Park and two magical days at Disneyland.",
+      "Stay for three nights in Hong Kong city and two nights at a Disneyland hotel, with daily breakfast and private transfers.",
+    ],
+    highlights: [
+      "3 nights in Hong Kong city and 2 nights at Disneyland Resort",
+      "Hong Kong city tour with a one-way Victoria Peak tram ride",
+      "Full-day Ocean Park admission",
+      "Two-day Hong Kong Disneyland pass",
+      "Private airport and hotel transfers",
+      "English-speaking guide for the city tour",
+      "Visa assistance and consultation",
+    ],
+    itinerary: [
+      {
+        day: "Day 1",
+        title: "Arrive in Hong Kong",
+        details: [
+          "Arrive at Hong Kong International Airport and meet the local representative.",
+          "Private transfer to the centrally located hotel.",
+          "Evening at leisure; overnight stay in Hong Kong.",
         ],
-        highlights: [
-            "3 nights in Hong Kong city and 2 nights at Disneyland Resort",
-            "Hong Kong city tour with a one-way Victoria Peak tram ride",
-            "Full-day Ocean Park admission",
-            "Two-day Hong Kong Disneyland pass",
-            "Private airport and hotel transfers",
-            "English-speaking guide for the city tour",
-            "Visa assistance and consultation"
+      },
+      {
+        day: "Day 2",
+        title: "Hong Kong City Tour",
+        details: [
+          "Half-day guided tour to Victoria Peak with one-way tram ride.",
+          "Visit Aberdeen Fishing Village and Repulse Bay.",
+          "Stop at a jewelry factory and souvenir shop; afternoon free for shopping or optional Sky100 or Madame Tussauds visit.",
+          "Overnight stay in Hong Kong.",
         ],
-        itinerary: [
-            {
-                day: "Day 1",
-                title: "Arrive in Hong Kong",
-                details: [
-                    "Arrive at Hong Kong International Airport and meet the local representative.",
-                    "Private transfer to the centrally located hotel.",
-                    "Evening at leisure; overnight stay in Hong Kong."
-                ]
-            },
-            {
-                day: "Day 2",
-                title: "Hong Kong City Tour",
-                details: [
-                    "Half-day guided tour to Victoria Peak with one-way tram ride.",
-                    "Visit Aberdeen Fishing Village and Repulse Bay.",
-                    "Stop at a jewelry factory and souvenir shop; afternoon free for shopping or optional Sky100 or Madame Tussauds visit.",
-                    "Overnight stay in Hong Kong."
-                ]
-            },
-            {
-                day: "Day 3",
-                title: "Ocean Park",
-                details: [
-                    "Enjoy a full day at Ocean Park with its rides, shows and animal attractions.",
-                    "Return to the hotel in the evening; overnight stay in Hong Kong."
-                ]
-            },
-            {
-                day: "Day 4",
-                title: "Transfer to Disneyland Resort",
-                details: [
-                    "Check out after breakfast and transfer to the Disneyland Resort hotel.",
-                    "Explore Hong Kong Disneyland, its themed lands, parades and shows.",
-                    "Overnight stay at a Disneyland hotel."
-                ]
-            },
-            {
-                day: "Day 5",
-                title: "Full Day at Disneyland",
-                details: [
-                    "Spend a full day at Hong Kong Disneyland with the included park pass.",
-                    "Enjoy attractions such as Hyperspace Mountain and It's a Small World, and the nighttime fireworks show.",
-                    "Overnight stay at a Disneyland hotel."
-                ]
-            },
-            {
-                day: "Day 6",
-                title: "Departure",
-                details: [
-                    "Check out after breakfast and take a private transfer to Hong Kong International Airport."
-                ]
-            }
+      },
+      {
+        day: "Day 3",
+        title: "Ocean Park",
+        details: [
+          "Enjoy a full day at Ocean Park with its rides, shows and animal attractions.",
+          "Return to the hotel in the evening; overnight stay in Hong Kong.",
         ],
-        inclusions: [
-            "3 nights in Hong Kong city and 2 nights in a Disneyland hotel",
-            "Daily breakfast",
-            "Full-day Disneyland passes for 2 days",
-            "Ocean Park tickets",
-            "Transfers in a private air-conditioned vehicle",
-            "Hong Kong city tour with an English-speaking guide",
-            "Airport pick-up and drop-off",
-            "Visa assistance and consultation"
+      },
+      {
+        day: "Day 4",
+        title: "Transfer to Disneyland Resort",
+        details: [
+          "Check out after breakfast and transfer to the Disneyland Resort hotel.",
+          "Explore Hong Kong Disneyland, its themed lands, parades and shows.",
+          "Overnight stay at a Disneyland hotel.",
         ],
-        exclusions: [
-            "International airfare",
-            "Lunches and dinners not mentioned in the inclusions",
-            "Visa fees and travel insurance unless confirmed in the final quote",
-            "Personal expenses and optional attractions",
-            "Any service not specifically listed as included"
-        ]
-    }
+      },
+      {
+        day: "Day 5",
+        title: "Full Day at Disneyland",
+        details: [
+          "Spend a full day at Hong Kong Disneyland with the included park pass.",
+          "Enjoy attractions such as Hyperspace Mountain and It's a Small World, and the nighttime fireworks show.",
+          "Overnight stay at a Disneyland hotel.",
+        ],
+      },
+      {
+        day: "Day 6",
+        title: "Departure",
+        details: [
+          "Check out after breakfast and take a private transfer to Hong Kong International Airport.",
+        ],
+      },
+    ],
+    inclusions: [
+      "3 nights in Hong Kong city and 2 nights in a Disneyland hotel",
+      "Daily breakfast",
+      "Full-day Disneyland passes for 2 days",
+      "Ocean Park tickets",
+      "Transfers in a private air-conditioned vehicle",
+      "Hong Kong city tour with an English-speaking guide",
+      "Airport pick-up and drop-off",
+      "Visa assistance and consultation",
+    ],
+    exclusions: [
+      "International airfare",
+      "Lunches and dinners not mentioned in the inclusions",
+      "Visa fees and travel insurance unless confirmed in the final quote",
+      "Personal expenses and optional attractions",
+      "Any service not specifically listed as included",
+    ],
+  },
 };
 
 function getElement(id) {
