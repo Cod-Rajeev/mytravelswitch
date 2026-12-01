@@ -1,33 +1,197 @@
 "use strict";
 
 const DUBAI_WHATSAPP="918460188483";
-const dubaiPackages={
-"dubai-best-seller":{
-title:"Best Selling Dubai Tour Package",price:"INR 24,000",duration:"3 Nights / 4 Days",image:"/images/tours-packages/dubai.avif",
-description:["Best Selling Dubai Tour Package","A short Dubai holiday covering a Dhow Cruise, city sightseeing, Burj Khalifa and desert safari.","The package includes 3 nights accommodation in a 3-star hotel with breakfast."],
-highlights:["Dhow Cruise dinner","Dubai city tour","Burj Al Arab","Palm Jumeirah","Burj Khalifa 124th and 125th floors","Desert safari","Camel ride and sandboarding","BBQ dinner"],
-itinerary:[
-{day:"Day 1",title:"Arrival and Dhow Cruise",details:["Arrival at Dubai International Airport","Hotel transfer and check-in","Evening Dhow Cruise dinner","Live entertainment and Dubai Creek views","Overnight stay"]},
-{day:"Day 2",title:"Dubai City and Burj Khalifa",details:["Half-day Dubai city tour","Visit Jumeirah Mosque, Burj Al Arab and Palm Jumeirah","Visit Atlantis The Palm and Dubai Mall","Visit Dubai Museum","Burj Khalifa 124th and 125th floors","Leisure evening"]},
-{day:"Day 3",title:"Desert Safari",details:["Morning at leisure or shopping","Dune bashing in 4x4 vehicle","Camel riding and sandboarding","Henna painting","BBQ dinner with belly dance and Tanoura show","Overnight stay"]},
-{day:"Day 4",title:"Departure",details:["Breakfast and check-out","Airport transfer","Return flight"]}
-],
-inclusions:["3 nights 3-star hotel accommodation","Daily breakfast","Airport transfers","Dhow Cruise with buffet dinner","Half-day Dubai city tour","Burj Khalifa 124th and 125th floor tickets","Desert Safari with BBQ dinner","AC sightseeing transfers"],
-exclusions:["Airfare","UAE visa fees","Lunches","Personal expenses","Tourism Dirham fee","Any service not mentioned"]},
-"dubai-abu-dhabi":{
-title:"Dubai & Abu Dhabi Delights",price:"INR 40,999",duration:"5 Nights / 6 Days",image:"/images/tours-packages/dubai.avif",
-description:["Dubai & Abu Dhabi Delights","An affordable 6-day UAE journey covering Dubai and Abu Dhabi attractions.","The package includes stays, flights, transfers and sightseeing as described by the travel team."],
-highlights:["Dubai Marina Dhow Cruise","Burj Khalifa","Dubai City Tour","Desert Safari","Abu Dhabi Grand Mosque","Ferrari World","Miracle Garden","Global Village"],
-itinerary:[
-{day:"Day 1",title:"Arrival in Dubai",details:["Arrival at Dubai International Airport","Hotel transfer and check-in","Dubai Marina Dhow Cruise","Buffet dinner and live entertainment","Overnight stay"]},
-{day:"Day 2",title:"Dubai City and Burj Khalifa",details:["Visit Burj Al Arab and Jumeirah Beach","Visit Palm Jumeirah and Dubai Museum","Burj Khalifa 124th-floor entry","Dubai Mall and Fountain Show","Overnight stay"]},
-{day:"Day 3",title:"Desert Safari",details:["Morning shopping and relaxation","Afternoon dune bashing","Camel ride","Tanoura dance","BBQ dinner","Overnight stay"]},
-{day:"Day 4",title:"Abu Dhabi and Ferrari World",details:["Drive to Abu Dhabi","Visit Sheikh Zayed Grand Mosque","Visit Emirates Palace and Qasr Al Watan","Entry to Ferrari World","Overnight stay in Dubai"]},
-{day:"Day 5",title:"Miracle Garden and Global Village",details:["Visit Dubai Miracle Garden","Visit Butterfly Garden","Evening at Global Village","Shopping and cultural shows","Overnight stay"]},
-{day:"Day 6",title:"Departure",details:["Leisure shopping at Gold Souk and Meena Bazaar","Transfer to Dubai Airport","Departure"]}
-],
-inclusions:["5 nights hotel accommodation","Daily breakfast and dinners","Dubai and Abu Dhabi sightseeing","Burj Khalifa tickets","Desert Safari","Airport transfers","Selected attraction tickets"],
-exclusions:["Personal expenses","Visa fees if not confirmed","Lunches","Optional attractions","Tourism Dirham fee","Services not mentioned"]}
+const dubaiPackages = {
+  "dubai-best-seller": {
+    title: "Best Selling Dubai Tour Package",
+    price: "INR 24,000",
+    duration: "3 Nights / 4 Days",
+    image: "/images/dubai/dubai-best-seller.jpg",
+    description: [
+      "Best Selling Dubai Tour Package",
+      "A short Dubai holiday covering a Dhow Cruise, city sightseeing, Burj Khalifa and desert safari.",
+      "The package includes 3 nights accommodation in a 3-star hotel with breakfast.",
+    ],
+    highlights: [
+      "Dhow Cruise dinner",
+      "Dubai city tour",
+      "Burj Al Arab",
+      "Palm Jumeirah",
+      "Burj Khalifa 124th and 125th floors",
+      "Desert safari",
+      "Camel ride and sandboarding",
+      "BBQ dinner",
+    ],
+    itinerary: [
+      {
+        day: "Day 1",
+        title: "Arrival and Dhow Cruise",
+        details: [
+          "Arrival at Dubai International Airport",
+          "Hotel transfer and check-in",
+          "Evening Dhow Cruise dinner",
+          "Live entertainment and Dubai Creek views",
+          "Overnight stay",
+        ],
+      },
+      {
+        day: "Day 2",
+        title: "Dubai City and Burj Khalifa",
+        details: [
+          "Half-day Dubai city tour",
+          "Visit Jumeirah Mosque, Burj Al Arab and Palm Jumeirah",
+          "Visit Atlantis The Palm and Dubai Mall",
+          "Visit Dubai Museum",
+          "Burj Khalifa 124th and 125th floors",
+          "Leisure evening",
+        ],
+      },
+      {
+        day: "Day 3",
+        title: "Desert Safari",
+        details: [
+          "Morning at leisure or shopping",
+          "Dune bashing in 4x4 vehicle",
+          "Camel riding and sandboarding",
+          "Henna painting",
+          "BBQ dinner with belly dance and Tanoura show",
+          "Overnight stay",
+        ],
+      },
+      {
+        day: "Day 4",
+        title: "Departure",
+        details: [
+          "Breakfast and check-out",
+          "Airport transfer",
+          "Return flight",
+        ],
+      },
+    ],
+    inclusions: [
+      "3 nights 3-star hotel accommodation",
+      "Daily breakfast",
+      "Airport transfers",
+      "Dhow Cruise with buffet dinner",
+      "Half-day Dubai city tour",
+      "Burj Khalifa 124th and 125th floor tickets",
+      "Desert Safari with BBQ dinner",
+      "AC sightseeing transfers",
+    ],
+    exclusions: [
+      "Airfare",
+      "UAE visa fees",
+      "Lunches",
+      "Personal expenses",
+      "Tourism Dirham fee",
+      "Any service not mentioned",
+    ],
+  },
+  "dubai-abu-dhabi": {
+    title: "Dubai & Abu Dhabi Delights",
+    price: "INR 40,999",
+    duration: "5 Nights / 6 Days",
+    image: "/images/dubai/dubai-abu-dhabi.jpg",
+    description: [
+      "Dubai & Abu Dhabi Delights",
+      "An affordable 6-day UAE journey covering Dubai and Abu Dhabi attractions.",
+      "The package includes stays, flights, transfers and sightseeing as described by the travel team.",
+    ],
+    highlights: [
+      "Dubai Marina Dhow Cruise",
+      "Burj Khalifa",
+      "Dubai City Tour",
+      "Desert Safari",
+      "Abu Dhabi Grand Mosque",
+      "Ferrari World",
+      "Miracle Garden",
+      "Global Village",
+    ],
+    itinerary: [
+      {
+        day: "Day 1",
+        title: "Arrival in Dubai",
+        details: [
+          "Arrival at Dubai International Airport",
+          "Hotel transfer and check-in",
+          "Dubai Marina Dhow Cruise",
+          "Buffet dinner and live entertainment",
+          "Overnight stay",
+        ],
+      },
+      {
+        day: "Day 2",
+        title: "Dubai City and Burj Khalifa",
+        details: [
+          "Visit Burj Al Arab and Jumeirah Beach",
+          "Visit Palm Jumeirah and Dubai Museum",
+          "Burj Khalifa 124th-floor entry",
+          "Dubai Mall and Fountain Show",
+          "Overnight stay",
+        ],
+      },
+      {
+        day: "Day 3",
+        title: "Desert Safari",
+        details: [
+          "Morning shopping and relaxation",
+          "Afternoon dune bashing",
+          "Camel ride",
+          "Tanoura dance",
+          "BBQ dinner",
+          "Overnight stay",
+        ],
+      },
+      {
+        day: "Day 4",
+        title: "Abu Dhabi and Ferrari World",
+        details: [
+          "Drive to Abu Dhabi",
+          "Visit Sheikh Zayed Grand Mosque",
+          "Visit Emirates Palace and Qasr Al Watan",
+          "Entry to Ferrari World",
+          "Overnight stay in Dubai",
+        ],
+      },
+      {
+        day: "Day 5",
+        title: "Miracle Garden and Global Village",
+        details: [
+          "Visit Dubai Miracle Garden",
+          "Visit Butterfly Garden",
+          "Evening at Global Village",
+          "Shopping and cultural shows",
+          "Overnight stay",
+        ],
+      },
+      {
+        day: "Day 6",
+        title: "Departure",
+        details: [
+          "Leisure shopping at Gold Souk and Meena Bazaar",
+          "Transfer to Dubai Airport",
+          "Departure",
+        ],
+      },
+    ],
+    inclusions: [
+      "5 nights hotel accommodation",
+      "Daily breakfast and dinners",
+      "Dubai and Abu Dhabi sightseeing",
+      "Burj Khalifa tickets",
+      "Desert Safari",
+      "Airport transfers",
+      "Selected attraction tickets",
+    ],
+    exclusions: [
+      "Personal expenses",
+      "Visa fees if not confirmed",
+      "Lunches",
+      "Optional attractions",
+      "Tourism Dirham fee",
+      "Services not mentioned",
+    ],
+  },
 };
 
 function createElement(tag,className,text=""){const el=document.createElement(tag);if(className)el.className=className;if(text)el.textContent=text;return el;}
