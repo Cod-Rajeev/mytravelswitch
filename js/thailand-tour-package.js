@@ -1,6 +1,6 @@
 "use strict";
 
-const THAILAND_WHATSAPP="918460188483";
+const THAILAND_WHATSAPP="919811677746";
 
 const thailandPackages = {
   "trendy-thailand": {

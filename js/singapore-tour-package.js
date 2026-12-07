@@ -1,6 +1,6 @@
 "use strict";
 
-const SINGAPORE_WHATSAPP="918460188483";
+const SINGAPORE_WHATSAPP="919811677746";
 
 const singaporePackages = {
   "singapore-bali": {

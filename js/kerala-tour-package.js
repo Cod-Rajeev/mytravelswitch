@@ -4,7 +4,7 @@
    MY TRAVEL SWITCH - KERALA PACKAGE DETAILS
 ========================================== */
 
-const KERALA_WHATSAPP = "918460188483";
+const KERALA_WHATSAPP = "919811677746";
 
 const keralaPackages = {
   /* ======================================

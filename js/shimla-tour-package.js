@@ -1,6 +1,6 @@
 "use strict";
 
-const SHIMLA_WHATSAPP = "918460188483";
+const SHIMLA_WHATSAPP = "919811677746";
 
 const shimlaPackages = {
   "best-shimla-manali": {

@@ -1,6 +1,6 @@
 "use strict";
 
-const MANALI_WHATSAPP = "918460188483";
+const MANALI_WHATSAPP = "919811677746";
 
 const manaliPackages = {
   "manali-honeymoon": {

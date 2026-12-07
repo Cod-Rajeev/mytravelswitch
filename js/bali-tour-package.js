@@ -1,6 +1,6 @@
 ﻿"use strict";
 
-const BALI_WHATSAPP = "918460188483";
+const BALI_WHATSAPP = "919811677746";
 
 const baliPackages = {
   "bali-romantic": {

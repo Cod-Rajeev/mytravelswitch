@@ -6,7 +6,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   whatsappContainer.innerHTML = `
         <a
-            href="https://wa.me/918048094245?text=Hello%20MyTravelSwitch%2C%20I%20am%20interested%20in%20your%20travel%20services.%20I%20would%20like%20to%20know%20more%20about%20tour%20packages%2C%20hotel%20bookings%2C%20holiday%20destinations%2C%20and%20travel%20deals.%20Please%20share%20the%20details."
+            href="https://wa.me/919811677746?text=Hello%20MyTravelSwitch%2C%20I%20am%20interested%20in%20your%20travel%20services.%20I%20would%20like%20to%20know%20more%20about%20tour%20packages%2C%20hotel%20bookings%2C%20holiday%20destinations%2C%20and%20travel%20deals.%20Please%20share%20the%20details."
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Enquire with My Travel Switch on WhatsApp"

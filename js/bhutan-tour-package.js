@@ -1,6 +1,6 @@
 "use strict";
 
-const BHUTAN_WHATSAPP = "918460188483";
+const BHUTAN_WHATSAPP = "919811677746";
 const bhutanPackages = {
   "amazing-bhutan": {
     title: "Amazing Bhutan Tour Package",

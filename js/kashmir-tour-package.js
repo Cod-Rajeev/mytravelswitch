@@ -1,6 +1,6 @@
 "use strict";
 
-const KASHMIR_WHATSAPP = "918460188483";
+const KASHMIR_WHATSAPP = "919811677746";
 
 const kashmirPackages = {
   "best-kashmir": {

@@ -1,6 +1,6 @@
 "use strict";
 
-const HONG_KONG_WHATSAPP = "918460188483";
+const HONG_KONG_WHATSAPP = "919811677746";
 const hongKongPackages = {
   "hong-kong-family-disneyland": {
     title: "Hong Kong Family Tour Package with Disneyland Stay",

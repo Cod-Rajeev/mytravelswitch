@@ -1,6 +1,6 @@
 "use strict";
 
-const EUROPE_WHATSAPP="918460188483";
+const EUROPE_WHATSAPP="919811677746";
 const europePackages = {
   "europe-summer": {
     title: "Europe Summer Tour Package",

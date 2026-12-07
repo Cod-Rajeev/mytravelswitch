@@ -1,6 +1,6 @@
 "use strict";
 
-const DUBAI_WHATSAPP = "918460188483";
+const DUBAI_WHATSAPP = "919811677746";
 const dubaiPackages = {
   "dubai-best-seller": {
     title: "Best Selling Dubai Tour Package",
