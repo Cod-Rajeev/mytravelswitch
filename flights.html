@@ -27,420 +27,390 @@
     <div id="header"></div>
 
     
-<!-- Flight HERO -->
-<section class="relative w-full overflow-hidden bg-black">
 
-    <!-- MOBILE HERO IMAGE -->
-    <img
-        src="/images/flight/flight-mobail.png"
-        alt="My Travel Switch"
-        class="block md:hidden h-auto w-full"
-    >
 
-    <!-- TABLET & PC HERO IMAGE -->
-    <img
-        src="/images/flight/flight-pc.png"
-        alt="My Travel Switch"
-        class="hidden md:block h-auto w-full object-contain"
-    >
 
-    <!-- GRADIENT OVERLAY -->
-    <div class="absolute inset-0 bg-gradient-to-r from-black/30 via-transparent to-transparent"></div>
+<!-- =========================================================
+     PREMIUM FLIGHT HERO - MYTRAVELSWITCH
+========================================================= -->
+
+<section class="relative isolate w-full overflow-hidden bg-[#07182c]">
+
+    <!-- BACKGROUND IMAGE -->
+    <picture>
+        <source
+            media="(max-width: 767px)"
+            srcset="/images/flight/flight-mobail.png"
+        >
+
+        <img
+            src="/images/flight/flight-pc.png"
+            alt="Premium Flight Booking - MyTravelSwitch"
+            class="absolute inset-0 h-full w-full object-cover object-center"
+        >
+    </picture>
+
+    <!-- IMAGE OVERLAY -->
+    <div class="absolute inset-0 bg-gradient-to-r from-[#061629]/95 via-[#061629]/65 to-[#061629]/10"></div>
+
+    <div class="absolute inset-0 bg-gradient-to-t from-[#07182c] via-transparent to-[#07182c]/20"></div>
+
 
     <!-- HERO CONTENT -->
-    <div class="absolute inset-0 z-10 flex items-center">
-
-        <div class="flex w-full items-center justify-between gap-2 px-2 sm:gap-3 sm:px-6 md:px-8 lg:px-12 xl:px-16">
-
-           
-            <!-- LEFT CONTENT -->
-            <div class="w-[51%] sm:w-[55%] md:w-[55%] text-white">
-            
-                <!-- SMALL TAGLINE -->
-                <div class="mb-1 sm:mb-4 flex items-center gap-2">
-                    <span class="h-px w-5 sm:w-9 bg-sky-400"></span>
-                
-                    <span class="text-[7px] sm:text-xs font-semibold uppercase tracking-[0.2em] text-sky-400">
-                        Flight Booking
-                    </span>
-                </div>
-            
-                <!-- MAIN HEADING -->
-                <h1 class="playfair-bold text-[20px] leading-tight sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl">
-                
-                    Your Journey,
-                    <span class="block mt-0 md:mt-1 text-sky-400">
-                        Above The
-                    </span>
-                    <span class="block mt-0 md:mt-1">
-                        Ordinary.
-                    </span>
-                
-                </h1>
-            
-                <!-- MINIMAL DETAIL -->
-                <div class="mt-3 sm:mt-6 flex w-fit items-center gap-2 bg-black/40 rounded-md p-2 md:p-4 ">
-                    <i class="fa-solid fa-plane text-sky-400 text-[10px] sm:text-base"></i>
-                    <span class="text-[7px] sm:text-xs tracking-widest text-white/80 uppercase">
-                        Find Your Next Flight
-                    </span>
-                </div>
+    <div class="relative z-10 mx-auto w-full flex  flex-col px-4 sm:px-8   lg:px-14 text-center justify-center py-10 md:py-5">
 
 
-                
-                <!-- HOTEL BOOKING CTA BUTTONS -->
-                <div class="mt-5 flex w-full flex-col gap-3 sm:mt-7 sm:flex-row sm:gap-4">
-                
-                    <!-- WHATSAPP BUTTON -->
-                    <a href="https://wa.me/919811677746?text=Hello%20MyTravelSwitch%2C%20I%20am%20interested%20in%20flight%20booking.%20I%20would%20like%20to%20know%20about%20available%20domestic%20and%20international%20flights%2C%20ticket%20prices%2C%20travel%20dates%20and%20booking%20options.%20Please%20assist%20me%20with%20my%20flight%20reservation."
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       aria-label="Enquire about hotel booking on WhatsApp"
-                       class="group inline-flex w-fit items-center justify-center gap-2 rounded-lg bg-[#16a34a] px-1 md:px-5 py-2 md:py-3 text-xs md:text-sm font-semibold text-white shadow-lg shadow-green-600/20 transition-all duration-300 hover:-translate-y-1 hover:bg-green-700 hover:shadow-xl sm:w-auto">
-                
-                        <i class="fa-brands fa-whatsapp text-xl transition-transform duration-300 group-hover:scale-110"></i>
-                
-                        <span>WhatsApp </span>
-                
-                        <i class="fa-solid fa-arrow-right text-xs transition-transform duration-300 group-hover:translate-x-1"></i>
-                    </a>
-                
-                
-                    <!-- DIRECT CALL BUTTON -->
-                    <a href="tel:+919811677746"
-                       aria-label="Call MyTravelSwitch for hotel booking"
-                       class="group inline-flex w-fit items-center justify-center gap-2 rounded-lg border border-white/70 bg-white px-1 md:px-5 py-2 md:py-3 text-xs md:text-sm font-semibold text-slate-900 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:border-sky-400 hover:bg-sky-50 sm:w-auto">
-                
-                        <i class="fa-solid fa-phone-volume text-lg text-sky-600 transition-transform duration-300 group-hover:rotate-12"></i>
-                
-                        <span>+91 9811677746</span>
-                
-                        <i class="fa-solid fa-arrow-right text-xs transition-transform duration-300 group-hover:translate-x-1"></i>
-                    </a>
-                
-                </div>
+        <!-- MAIN HEADING -->
+        <div class=" text-white">
 
-            
-            </div>
-            
+            <h1 class="playfair-bold text-4xl leading-[1.12] sm:text-5xl">
 
+                The World Is
 
-            <!-- =========================================================
-                 RIGHT SIDE FLIGHT BOOKING ENQUIRY FORM
-            ========================================================= -->
+                <span class="text-sky-400">
+                    Closer Than
+                </span>
 
-            <div class="w-[44%] sm:w-[38%] lg:w-[35%] max-w-md shrink-0">
-            
-                <div class="rounded-lg border border-white bg-white/10 p-2 shadow-2xl backdrop-blur-xl sm:rounded-2xl sm:p-4 lg:p-5">
-                
-                    <!-- FORM HEADING -->
-                    <div class="mb-1.5 sm:mb-4">
-                    
-                        <h3 class="text-[10px] sm:text-lg md:text-2xl playfair-bold text-white">
-                            <i class="fa-solid fa-plane-departure text-xs text-amber-500 sm:text-2xl"></i>
-                            Flight Enquiry
-                        </h3>
-                    
-                        <p class="mt-1 hidden text-sm text-gray-200 sm:block">
-                            Share your journey details to get flight options.
-                        </p>
-                    
-                    </div>
-                
-                
-                    <!-- FLIGHT ENQUIRY FORM -->
-                    <form id="travelEnquiryForm" class="space-y-1.5 sm:space-y-3">
-                    
-                        <!-- ROW 1: NAME + MOBILE -->
-                        <div class="grid grid-cols-2 gap-1.5 sm:gap-3">
-                        
-                            <!-- NAME -->
-                            <div class="min-w-0">
-                            
-                                <label for="travelName"
-                                    class="mb-0 block text-[8px] font-medium text-white sm:mb-1.5 sm:text-sm">
-                            
-                                    <i class="fa-regular fa-user mr-1 text-sky-400"></i>
-                                    Name
-                            
-                                </label>
-                            
-                                <input
-                                    type="text"
-                                    id="travelName"
-                                    placeholder="Your name"
-                                    required
-                                    autocomplete="name"
-                                    class="min-w-0 w-full rounded-md border border-white bg-white/10 px-1.5 py-1 text-[8px] text-white placeholder-white outline-none transition focus:border-sky-400 focus:ring-1 focus:ring-sky-400 sm:rounded-lg sm:px-3 sm:py-2.5 sm:text-sm"
-                                >
-                            
-                            </div>
-                        
-                        
-                            <!-- MOBILE -->
-                            <div class="min-w-0">
-                            
-                                <label for="travelMobile"
-                                    class="mb-0 block text-[8px] font-medium text-white sm:mb-1.5 sm:text-sm">
-                            
-                                    <i class="fa-solid fa-phone mr-1 text-sky-400"></i>
-                                    Mobile
-                            
-                                </label>
-                            
-                                <input
-                                    type="tel"
-                                    id="travelMobile"
-                                    placeholder="10-digit number"
-                                    pattern="[0-9]{10}"
-                                    maxlength="10"
-                                    inputmode="numeric"
-                                    required
-                                    autocomplete="tel"
-                                    class="min-w-0 w-full rounded-md border border-white bg-white/10 px-1.5 py-1 text-[8px] text-white placeholder-white outline-none transition focus:border-sky-400 focus:ring-1 focus:ring-sky-400 sm:rounded-lg sm:px-3 sm:py-2.5 sm:text-sm"
-                                >
-                            
-                            </div>
-                        
-                        </div>
-                    
-                    
-                        <!-- ROW 2: FROM + TO -->
-                        <div class="grid grid-cols-2 gap-1.5 sm:gap-3">
-                        
-                            <!-- FROM -->
-                            <div class="min-w-0">
-                            
-                                <label for="travelFrom"
-                                    class="mb-0 block text-[8px] font-medium text-white sm:mb-1.5 sm:text-sm">
-                            
-                                    <i class="fa-solid fa-plane-departure mr-1 text-sky-400"></i>
-                                    From
-                            
-                                </label>
-                            
-                                <input
-                                    type="text"
-                                    id="travelFrom"
-                                    placeholder="Departure city"
-                                    required
-                                    autocomplete="off"
-                                    class="min-w-0 w-full rounded-md border border-white bg-white/10 px-1.5 py-1 text-[8px] text-white placeholder-white outline-none transition focus:border-sky-400 focus:ring-1 focus:ring-sky-400 sm:rounded-lg sm:px-3 sm:py-2.5 sm:text-sm"
-                                >
-                            
-                            </div>
-                        
-                        
-                            <!-- TO -->
-                            <div class="min-w-0">
-                            
-                                <label for="travelTo"
-                                    class="mb-0 block text-[8px] font-medium text-white sm:mb-1.5 sm:text-sm">
-                            
-                                    <i class="fa-solid fa-plane-arrival mr-1 text-sky-400"></i>
-                                    To
-                            
-                                </label>
-                            
-                                <input
-                                    type="text"
-                                    id="travelTo"
-                                    placeholder="Destination city"
-                                    required
-                                    autocomplete="off"
-                                    class="min-w-0 w-full rounded-md border border-white bg-white/10 px-1.5 py-1 text-[8px] text-white placeholder-white outline-none transition focus:border-sky-400 focus:ring-1 focus:ring-sky-400 sm:rounded-lg sm:px-3 sm:py-2.5 sm:text-sm"
-                                >
-                            
-                            </div>
-                        
-                        </div>
-                    
-                    
-                        <!-- ROW 3: ADULTS + CHILDREN -->
-                        <div class="grid grid-cols-2 gap-1.5 sm:gap-3">
-                        
-                            <!-- ADULTS -->
-                            <div class="min-w-0">
-                            
-                                <label for="travelAdults"
-                                    class="mb-0 block text-[8px] font-medium text-white sm:mb-1.5 sm:text-sm">
-                            
-                                    <i class="fa-solid fa-user-group mr-1 text-sky-400"></i>
-                                    Adults
-                            
-                                </label>
-                            
-                                <div
-                                    class="flex w-full items-center justify-between gap-1 rounded-md border border-white bg-white/10 px-1 py-0.5 sm:rounded-lg sm:px-2 sm:py-2">
-                            
-                                    <!-- DECREASE ADULTS -->
-                                    <button
-                                        type="button"
-                                        id="adultsMinus"
-                                        aria-label="Decrease adults"
-                                        class="flex h-4 w-4 shrink-0 cursor-pointer items-center justify-center rounded bg-white/10 text-white transition hover:bg-sky-500 disabled:cursor-not-allowed disabled:opacity-40 sm:h-8 sm:w-8">
-                            
-                                        <i class="fa-solid fa-minus text-[7px] sm:text-xs"></i>
-                            
-                                    </button>
-                                
-                                    <!-- ADULTS INPUT -->
-                                    <input
-                                        type="number"
-                                        id="travelAdults"
-                                        value="1"
-                                        min="1"
-                                        max="9"
-                                        step="1"
-                                        required
-                                        inputmode="numeric"
-                                        aria-label="Number of adults"
-                                        class="min-w-0 w-full appearance-none border-0 bg-transparent py-0 text-center text-[9px] font-semibold leading-none text-white outline-none [color-scheme:dark] sm:text-sm"
-                                    >
-                                
-                                    <!-- INCREASE ADULTS -->
-                                    <button
-                                        type="button"
-                                        id="adultsPlus"
-                                        aria-label="Increase adults"
-                                        class="flex h-4 w-4 shrink-0 cursor-pointer items-center justify-center rounded bg-white/10 text-white transition hover:bg-sky-500 disabled:cursor-not-allowed disabled:opacity-40 sm:h-8 sm:w-8">
-                                
-                                        <i class="fa-solid fa-plus text-[7px] sm:text-xs"></i>
-                                
-                                    </button>
-                                
-                                </div>
-                            
-                            </div>
-                        
-                        
-                            <!-- CHILDREN -->
-                            <div class="min-w-0">
-                            
-                                <label for="travelChildren"
-                                    class="mb-0 block text-[8px] font-medium text-white sm:mb-1.5 sm:text-sm">
-                            
-                                    <i class="fa-solid fa-child-reaching mr-1 text-sky-400"></i>
-                                    Children
-                            
-                                </label>
-                            
-                                <div
-                                    class="flex w-full items-center justify-between gap-1 rounded-md border border-white bg-white/10 px-1 py-0.5 sm:rounded-lg sm:px-2 sm:py-2">
-                            
-                                    <!-- DECREASE CHILDREN -->
-                                    <button
-                                        type="button"
-                                        id="childrenMinus"
-                                        aria-label="Decrease children"
-                                        class="flex h-4 w-4 shrink-0 cursor-pointer items-center justify-center rounded bg-white/10 text-white transition hover:bg-sky-500 disabled:cursor-not-allowed disabled:opacity-40 sm:h-8 sm:w-8">
-                            
-                                        <i class="fa-solid fa-minus text-[7px] sm:text-xs"></i>
-                            
-                                    </button>
-                                
-                                    <!-- CHILDREN INPUT -->
-                                    <input
-                                        type="number"
-                                        id="travelChildren"
-                                        value="0"
-                                        min="0"
-                                        max="6"
-                                        step="1"
-                                        required
-                                        inputmode="numeric"
-                                        aria-label="Number of children"
-                                        class="min-w-0 w-full appearance-none border-0 bg-transparent py-0 text-center text-[9px] font-semibold leading-none text-white outline-none [color-scheme:dark] sm:text-sm"
-                                    >
-                                
-                                    <!-- INCREASE CHILDREN -->
-                                    <button
-                                        type="button"
-                                        id="childrenPlus"
-                                        aria-label="Increase children"
-                                        class="flex h-4 w-4 shrink-0 cursor-pointer items-center justify-center rounded bg-white/10 text-white transition hover:bg-sky-500 disabled:cursor-not-allowed disabled:opacity-40 sm:h-8 sm:w-8">
-                                
-                                        <i class="fa-solid fa-plus text-[7px] sm:text-xs"></i>
-                                
-                                    </button>
-                                
-                                </div>
-                            
-                            </div>
-                        
-                        </div>
-                                            
-                        <!-- ROW 4: DEPARTURE + RETURN DATE -->
-                        <div class="grid grid-cols-2 gap-1.5 sm:gap-3">
-                        
-                            <!-- DEPARTURE DATE -->
-                            <div class="min-w-0">
-                            
-                                <label for="travelDate"
-                                    class="mb-0 block text-[8px] font-medium text-white sm:mb-1.5 sm:text-sm">
-                            
-                                    <i class="fa-regular fa-calendar-days mr-1 text-sky-400"></i>
-                                    Departure
-                            
-                                </label>
-                            
-                                <input
-                                    type="date"
-                                    id="travelDate"
-                                    required
-                                    class="min-w-0 w-full rounded-md border border-white bg-white/10 px-1 py-1 text-[7px] text-white outline-none transition focus:border-sky-400 focus:ring-1 focus:ring-sky-400 [color-scheme:dark] sm:rounded-lg sm:px-3 sm:py-2.5 sm:text-sm"
-                                >
-                            
-                            </div>
-                        
-                        
-                            <!-- RETURN DATE -->
-                            <div class="min-w-0">
-                            
-                                <label for="travelReturnDate"
-                                    class="mb-0 block text-[8px] font-medium text-white sm:mb-1.5 sm:text-sm">
-                            
-                                    <i class="fa-solid fa-calendar-check mr-1 text-sky-400"></i>
-                                    Return Date
-                            
-                                </label>
-                            
-                                <input
-                                    type="date"
-                                    id="travelReturnDate"
-                                    class="min-w-0 w-full rounded-md border border-white bg-white/10 px-1 py-1 text-[7px] text-white outline-none transition focus:border-sky-400 focus:ring-1 focus:ring-sky-400 [color-scheme:dark] sm:rounded-lg sm:px-3 sm:py-2.5 sm:text-sm"
-                                >
-                            
-                            </div>
-                        
-                        </div>
-                    
-                    
-                        <!-- SUBMIT BUTTON -->
-                        <button
-                            type="submit"
-                            class="flex w-full cursor-pointer items-center justify-center gap-1 rounded-md bg-sky-500 px-2 py-1.5 text-[8px] poppins-bold text-white shadow-lg shadow-sky-500/20 transition duration-300 hover:bg-sky-400 sm:gap-2 sm:rounded-lg sm:px-4 sm:py-3 sm:text-sm"
-                        >
-                    
-                            <i class="fa-solid fa-paper-plane"></i>
-                            Send Flight Enquiry
-                            <span>↗</span>
-                    
-                        </button>
-                    
-                    </form>
-                
-                
-                </div>
-            
-            </div>
+                You Think.
 
+            </h1>
+
+            <p class="mt-2 text-xs leading-6 text-white/80 sm:text-sm lg:text-base">
+
+                Discover seamless journeys, explore exciting destinations
+                and fly with confidence. Your next adventure starts here.
+
+            </p>
 
         </div>
+
+
+        <!-- TRUST DETAILS -->
+        <div class="mt-2 flex flex-wrap text-center justify-center w-full items-center gap-x-5 gap-y-3 text-[10px] font-medium text-white/90 sm:text-xs">
+
+            <div class="flex items-center gap-2">
+                <i class="fa-solid fa-earth-asia text-sky-400"></i>
+                Domestic & International
+            </div>
+
+            <div class="flex items-center gap-2">
+                <i class="fa-solid fa-ticket text-sky-400"></i>
+                Hassle-Free Booking
+            </div>
+
+            <div class="flex items-center gap-2">
+                <i class="fa-solid fa-headset text-sky-400"></i>
+                Booking Assistance
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         FLOATING BOOKING DASHBOARD
+    ====================================================== -->
+
+    <div class="relative z-20 mx-auto  w-full max-w-[1380px] px-3 pb-10 sm:px-8 lg:px-12">
+
+        <div class="overflow-hidden rounded-2xl border border-white/80 bg-white shadow-[0_25px_70px_rgba(0,0,0,0.25)] sm:rounded-3xl">
+
+            <!-- FORM TOP HEADER -->
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 px-4 py-4 sm:px-7 sm:py-5">
+
+                <div class="flex items-center gap-3">
+
+                    <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-sky-100 text-sky-600 sm:h-12 sm:w-12">
+                        <i class="fa-solid fa-plane-departure text-lg sm:text-xl"></i>
+                    </div>
+
+                    <div>
+                        <h2 class="playfair-bold text-lg text-slate-900 sm:text-2xl">
+                            Book Your Journey
+                        </h2>
+
+                        <p class="mt-0.5 text-[10px] text-slate-500 sm:text-xs">
+                            Tell us where you want to fly.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="flex items-center gap-2 rounded-full bg-sky-50 px-3 py-2 text-[9px] font-bold uppercase tracking-wider text-sky-700 sm:text-[10px]">
+
+                    <span class="h-2 w-2 rounded-full bg-green-500"></span>
+
+                    Flight Enquiry
+
+                </div>
+
+            </div>
+
+
+            <!-- BOOKING FORM -->
+            <form id="travelEnquiryForm" class="p-4 sm:p-7">
+
+                <!-- PASSENGER DETAILS -->
+                <div class="mb-5 grid grid-cols-2 gap-3 lg:grid-cols-4">
+
+                    <div>
+                        <label for="travelName" class="mb-2 block text-xs font-bold text-slate-700">
+                            <i class="fa-regular fa-user mr-1 text-sky-600"></i>
+                            Full Name *
+                        </label>
+
+                        <input
+                            type="text"
+                            id="travelName"
+                            placeholder="Enter your name"
+                            required
+                            autocomplete="name"
+                            class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-3 text-xs text-slate-800 outline-none transition focus:border-sky-500 focus:bg-white focus:ring-2 focus:ring-sky-100 sm:text-sm"
+                        >
+                    </div>
+
+
+                    <div>
+                        <label for="travelMobile" class="mb-2 block text-xs font-bold text-slate-700">
+                            <i class="fa-solid fa-phone mr-1 text-sky-600"></i>
+                            Mobile Number *
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="travelMobile"
+                            placeholder="10-digit mobile"
+                            pattern="[0-9]{10}"
+                            maxlength="10"
+                            inputmode="numeric"
+                            required
+                            autocomplete="tel"
+                            class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-3 text-xs text-slate-800 outline-none transition focus:border-sky-500 focus:bg-white focus:ring-2 focus:ring-sky-100 sm:text-sm"
+                        >
+                    </div>
+
+
+                    <div>
+                        <label for="travelFrom" class="mb-2 block text-xs font-bold text-slate-700">
+                            <i class="fa-solid fa-plane-departure mr-1 text-sky-600"></i>
+                            Flying From *
+                        </label>
+
+                        <input
+                            type="text"
+                            id="travelFrom"
+                            placeholder="Departure city"
+                            required
+                            autocomplete="off"
+                            class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-3 text-xs text-slate-800 outline-none transition focus:border-sky-500 focus:bg-white focus:ring-2 focus:ring-sky-100 sm:text-sm"
+                        >
+                    </div>
+
+
+                    <div>
+                        <label for="travelTo" class="mb-2 block text-xs font-bold text-slate-700">
+                            <i class="fa-solid fa-plane-arrival mr-1 text-sky-600"></i>
+                            Flying To *
+                        </label>
+
+                        <input
+                            type="text"
+                            id="travelTo"
+                            placeholder="Destination city"
+                            required
+                            autocomplete="off"
+                            class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-3 text-xs text-slate-800 outline-none transition focus:border-sky-500 focus:bg-white focus:ring-2 focus:ring-sky-100 sm:text-sm"
+                        >
+                    </div>
+
+                </div>
+
+
+                <!-- JOURNEY DETAILS -->
+                <div class="grid grid-cols-2 gap-3 lg:grid-cols-4">
+
+                    <!-- DEPARTURE -->
+                    <div>
+                        <label for="travelDate" class="mb-2 block text-xs font-bold text-slate-700">
+                            <i class="fa-regular fa-calendar-days mr-1 text-sky-600"></i>
+                            Departure Date *
+                        </label>
+
+                        <input
+                            type="date"
+                            id="travelDate"
+                            required
+                            class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-3 text-xs text-slate-700 outline-none focus:border-sky-500 focus:ring-2 focus:ring-sky-100 sm:text-sm"
+                        >
+                    </div>
+
+
+                    <!-- RETURN -->
+                    <div>
+                        <label for="travelReturnDate" class="mb-2 block text-xs font-bold text-slate-700">
+                            <i class="fa-solid fa-calendar-check mr-1 text-sky-600"></i>
+                            Return Date
+                        </label>
+
+                        <input
+                            type="date"
+                            id="travelReturnDate"
+                            class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-3 text-xs text-slate-700 outline-none focus:border-sky-500 focus:ring-2 focus:ring-sky-100 sm:text-sm"
+                        >
+                    </div>
+
+
+                    <!-- ADULTS -->
+                    <div>
+                        <label for="travelAdults" class="mb-2 block text-xs font-bold text-slate-700">
+                            <i class="fa-solid fa-user-group mr-1 text-sky-600"></i>
+                            Adults
+                        </label>
+
+                        <div class="flex h-[42px] items-center justify-between rounded-xl border border-slate-200 bg-slate-50 px-2">
+
+                            <button
+                                type="button"
+                                id="adultsMinus"
+                                aria-label="Decrease adults"
+                                class="flex h-7 w-7 items-center justify-center rounded-lg bg-white text-slate-600 shadow-sm transition hover:bg-sky-100 hover:text-sky-700 disabled:opacity-30 cursor-pointer"
+                            >
+                                <i class="fa-solid fa-minus text-[10px]"></i>
+                            </button>
+
+                            <input
+                                type="number"
+                                id="travelAdults"
+                                value="1"
+                                min="1"
+                                max="9"
+                                step="1"
+                                required
+                                aria-label="Number of adults"
+                                class="w-10 border-0 bg-transparent text-center text-sm font-bold text-slate-800 outline-none"
+                            >
+
+                            <button
+                                type="button"
+                                id="adultsPlus"
+                                aria-label="Increase adults"
+                                class="flex h-7 w-7 items-center justify-center rounded-lg bg-white text-slate-600 shadow-sm transition hover:bg-sky-100 hover:text-sky-700 disabled:opacity-30 cursor-pointer"
+                            >
+                                <i class="fa-solid fa-plus text-[10px]"></i>
+                            </button>
+
+                        </div>
+                    </div>
+
+
+                    <!-- CHILDREN -->
+                    <div>
+                        <label for="travelChildren" class="mb-2 block text-xs font-bold text-slate-700">
+                            <i class="fa-solid fa-child-reaching mr-1 text-sky-600"></i>
+                            Children
+                        </label>
+
+                        <div class="flex h-[42px] items-center justify-between rounded-xl border border-slate-200 bg-slate-50 px-2">
+
+                            <button
+                                type="button"
+                                id="childrenMinus"
+                                aria-label="Decrease children"
+                                class="flex h-7 w-7 items-center justify-center rounded-lg bg-white text-slate-600 shadow-sm transition hover:bg-sky-100 hover:text-sky-700 disabled:opacity-30 cursor-pointer"
+                            >
+                                <i class="fa-solid fa-minus text-[10px]"></i>
+                            </button>
+
+                            <input
+                                type="number"
+                                id="travelChildren"
+                                value="0"
+                                min="0"
+                                max="6"
+                                step="1"
+                                required
+                                aria-label="Number of children"
+                                class="w-10 border-0 bg-transparent text-center text-sm font-bold text-slate-800 outline-none"
+                            >
+
+                            <button
+                                type="button"
+                                id="childrenPlus"
+                                aria-label="Increase children"
+                                class="flex h-7 w-7 items-center justify-center rounded-lg bg-white text-slate-600 shadow-sm transition hover:bg-sky-100 hover:text-sky-700 disabled:opacity-30 cursor-pointer"
+                            >
+                                <i class="fa-solid fa-plus text-[10px]"></i>
+                            </button>
+
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- BOTTOM ACTIONS -->
+                <div class="mt-6 flex flex-col gap-3 border-t border-slate-100 pt-5 sm:flex-row sm:items-center sm:justify-between">
+
+                    <p class="max-w-sm text-[10px] leading-5 text-slate-500 sm:text-xs">
+                        <i class="fa-solid fa-shield-halved mr-1 text-green-600"></i>
+                        Our team will help you find suitable flights and fares for your journey.
+                    </p>
+
+
+                    <button
+                        type="submit"
+                        class="group flex w-full items-center justify-center gap-3 rounded-xl bg-sky-600 px-7 py-3.5 text-xs font-bold text-white shadow-lg shadow-sky-600/20 transition duration-300 hover:-translate-y-1 hover:bg-sky-700 hover:shadow-xl sm:w-auto sm:text-sm cursor-pointer"
+                    >
+                        Send Flight Enquiry
+
+                        <i class="fa-solid fa-arrow-right transition-transform duration-300 group-hover:translate-x-1"></i>
+                    </button>
+
+                </div>
+
+            </form>
+
+
+            <!-- CONTACT STRIP -->
+            <div class="flex flex-wrap items-center justify-between gap-3 bg-[#07182c] px-4 py-3 sm:px-7">
+
+                <span class="text-[10px] font-medium text-white/70 sm:text-xs">
+                    Need assistance with your booking?
+                </span>
+
+                <div class="flex items-center gap-3">
+
+                    <a
+                        href="https://wa.me/919811677746?text=Hello%20MyTravelSwitch%2C%20I%20am%20interested%20in%20flight%20booking."
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="flex items-center gap-2 text-xs font-semibold text-green-400 transition hover:text-green-600 cursor-pointer"
+                    >
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        WhatsApp
+                    </a>
+
+                    <span class="h-4 w-px bg-white/20"></span>
+
+                    <a
+                        href="tel:+919811677746"
+                        class="flex items-center gap-2 text-xs font-semibold text-white transition hover:text-sky-400 cursor-pointer"
+                    >
+                        <i class="fa-solid fa-phone text-sm"></i>
+                        +91 9811677746
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
     </div>
 
 </section>
-
 
 
 <!-- =========================================================
@@ -454,22 +424,17 @@ document.addEventListener("DOMContentLoaded", function () {
 
     if (!form) return;
 
-
-    // =====================================================
     // ELEMENTS
-    // =====================================================
-
     const adultsInput = document.getElementById("travelAdults");
     const childrenInput = document.getElementById("travelChildren");
 
     const departureDate = document.getElementById("travelDate");
     const returnDate = document.getElementById("travelReturnDate");
 
+    const mobileInput = document.getElementById("travelMobile");
 
-    // =====================================================
-    // PASSENGER COUNTER FUNCTION
-    // =====================================================
 
+    // PASSENGER COUNTERS
     function setupPassengerCounter(inputId, minusId, plusId, min, max) {
 
         const input = document.getElementById(inputId);
@@ -480,47 +445,26 @@ document.addEventListener("DOMContentLoaded", function () {
 
             let count = parseInt(value, 10);
 
-            if (isNaN(count)) {
-                count = min;
-            }
+            if (isNaN(count)) count = min;
 
             count = Math.max(min, Math.min(max, count));
 
             input.value = count;
 
-            // Disable minus at minimum
             minus.disabled = count <= min;
-
-            // Disable plus at maximum
             plus.disabled = count >= max;
-
         }
 
-
-        // MINUS BUTTON
         minus.addEventListener("click", function () {
-
-            const currentValue = parseInt(input.value, 10) || min;
-
-            updateValue(currentValue - 1);
-
+            updateValue((parseInt(input.value, 10) || min) - 1);
         });
 
-
-        // PLUS BUTTON
         plus.addEventListener("click", function () {
-
-            const currentValue = parseInt(input.value, 10) || min;
-
-            updateValue(currentValue + 1);
-
+            updateValue((parseInt(input.value, 10) || min) + 1);
         });
 
-
-        // MANUAL TYPING
         input.addEventListener("input", function () {
 
-            // Allow temporary empty input while typing
             if (this.value === "") {
                 minus.disabled = true;
                 plus.disabled = true;
@@ -532,187 +476,106 @@ document.addEventListener("DOMContentLoaded", function () {
             if (Number.isInteger(value)) {
                 updateValue(value);
             }
-
         });
 
-
-        // Validate after manual typing
         input.addEventListener("blur", function () {
             updateValue(this.value);
         });
 
-
-        // Initial value
         updateValue(input.value);
-
     }
 
 
-    // ADULTS: 1 TO 9
-    setupPassengerCounter(
-        "travelAdults",
-        "adultsMinus",
-        "adultsPlus",
-        1,
-        9
-    );
+    setupPassengerCounter("travelAdults", "adultsMinus", "adultsPlus", 1, 9);
+    setupPassengerCounter("travelChildren", "childrenMinus", "childrenPlus", 0, 6);
 
 
-    // CHILDREN: 0 TO 6
-    setupPassengerCounter(
-        "travelChildren",
-        "childrenMinus",
-        "childrenPlus",
-        0,
-        6
-    );
-
-
-    // =====================================================
-    // CURRENT DATE
-    // =====================================================
-
+    // CURRENT LOCAL DATE
     const today = new Date();
 
     const localToday = new Date(
         today.getTime() - today.getTimezoneOffset() * 60000
     ).toISOString().split("T")[0];
 
-
-    // Prevent past departure dates
     departureDate.min = localToday;
-
-    // Prevent past return dates
     returnDate.min = localToday;
 
 
-    // =====================================================
     // RETURN DATE VALIDATION
-    // =====================================================
-
     departureDate.addEventListener("change", function () {
 
         const selectedDeparture = this.value;
 
         returnDate.min = selectedDeparture || localToday;
 
-        if (
-            returnDate.value &&
-            returnDate.value < selectedDeparture
-        ) {
+        if (returnDate.value && returnDate.value < selectedDeparture) {
             returnDate.value = "";
         }
-
     });
 
 
-    // =====================================================
-    // MOBILE NUMBER VALIDATION
-    // =====================================================
-
-    const mobileInput = document.getElementById("travelMobile");
-
+    // MOBILE VALIDATION
     mobileInput.addEventListener("input", function () {
-
         this.value = this.value.replace(/\D/g, "").slice(0, 10);
-
     });
 
 
-    // =====================================================
-    // FORM SUBMISSION TO WHATSAPP
-    // =====================================================
-
+    // FORM SUBMISSION
     form.addEventListener("submit", function (e) {
 
         e.preventDefault();
 
-
-        // Passenger details
         const name = document.getElementById("travelName").value.trim();
-
         const mobile = mobileInput.value.trim();
 
-
-        // Journey details
         const from = document.getElementById("travelFrom").value.trim();
-
         const to = document.getElementById("travelTo").value.trim();
 
+        const adults = Number(adultsInput.value);
+        const children = Number(childrenInput.value);
 
-        // Passenger count
-        const adults = adultsInput.value;
-
-        const children = childrenInput.value;
-
-
-        // Travel dates
         const date = departureDate.value;
-
         const returnTravelDate = returnDate.value || "Not specified";
 
 
-        // =================================================
         // VALIDATION
-        // =================================================
-
-        if (mobile.length !== 10) {
-
+        if (!/^[0-9]{10}$/.test(mobile)) {
             alert("Please enter a valid 10-digit mobile number.");
-
             mobileInput.focus();
-
             return;
-
         }
-
 
         if (from.toLowerCase() === to.toLowerCase()) {
-
             alert("Departure and destination cannot be the same.");
-
             return;
-
         }
 
-
-        if (Number(adults) < 1 || Number(adults) > 9) {
-
+        if (!Number.isInteger(adults) || adults < 1 || adults > 9) {
             alert("Please select between 1 and 9 adults.");
-
             adultsInput.focus();
-
             return;
-
         }
 
-
-        if (Number(children) < 0 || Number(children) > 6) {
-
+        if (!Number.isInteger(children) || children < 0 || children > 6) {
             alert("Please select between 0 and 6 children.");
-
             childrenInput.focus();
-
             return;
-
         }
 
+        if (date < localToday) {
+            alert("Departure date cannot be in the past.");
+            departureDate.focus();
+            return;
+        }
 
         if (returnDate.value && returnDate.value < date) {
-
             alert("Return date cannot be earlier than departure date.");
-
             returnDate.focus();
-
             return;
-
         }
 
 
-        // =================================================
         // WHATSAPP MESSAGE
-        // =================================================
-
         const message =
 `Hello MyTravelSwitch!
 
@@ -732,7 +595,7 @@ To: ${to}
 
 Adults: ${adults}
 Children: ${children}
-Total Passengers: ${Number(adults) + Number(children)}
+Total Passengers: ${adults + children}
 
 ---------- TRAVEL DETAILS ----------
 
@@ -745,15 +608,10 @@ Thank you!
 MyTravelSwitch`;
 
 
-        // =================================================
-        // OPEN WHATSAPP
-        // =================================================
-
-        const whatsappNumber = "918796050893";
+        const whatsappNumber = "919811677746";
 
         const whatsappURL =
             `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
-
 
         window.open(whatsappURL, "_blank");
 
@@ -761,6 +619,8 @@ MyTravelSwitch`;
 
 });
 </script>
+
+
 
 
 
