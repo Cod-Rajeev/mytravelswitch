@@ -1,19 +1,19 @@
 <header
     id="siteHeader"
-    class="fixed inset-x-0 top-0 z-[9999] bg-white  shadow-xl backdrop-blur-xl transition-transform duration-500 ease-out"
+    class="site-header fixed inset-x-0 top-0 z-[9999] transition-transform duration-500 ease-out py-1"
 >
 
         <!-- TOP MINI NAVBAR -->
-<div
+<!-- <div
     id="topNavbar"
     class="relative z-10 w-full h-9 bg-black/90 text-white border-b border-slate-800"
 >
     <div class="mx-auto flex h-full w-full items-center justify-between gap-3 px-3 sm:px-6 lg:px-16">
 
-        <!-- LEFT CONTACT -->
+        
         <div class="flex min-w-0 items-center gap-3 sm:gap-6">
 
-            <!-- MOBILE -->
+           
             <a
                 href="tel:+919811677746"
                 class="flex shrink-0 items-center gap-1.5 text-[10px] sm:text-xs "
@@ -22,7 +22,7 @@
                 <span class="hover:text-amber-400 transition">+91 9811677746</span>
             </a>
 
-            <!-- EMAIL -->
+            
             <a
                 href="mailto:mytravelswitch@gmail.com"
                 class="flex min-w-0 items-center gap-1.5 text-[10px] sm:text-[13px]"
@@ -33,7 +33,7 @@
 
         </div>
 
-        <!-- RIGHT SOCIAL ICONS -->
+        
         <div class="flex shrink-0 items-center gap-3 sm:gap-8">
 
             
@@ -65,20 +65,18 @@
 
     </div>
 </div>
+ -->
+
+
+
     <div class="mx-auto max-w-[1400px] px-2 sm:px-6 lg:px-8">
-
-
-
-
-
-
         <!-- MAIN NAVBAR -->
-        <div class="relative flex  items-center justify-between text-sm poppins-semibold text-gray-700">
+        <div class="site-header__navigation relative flex items-center justify-between text-sm poppins-semibold">
 
             <!-- LOGO -->
             <a
                 href="/"
-                class="flex shrink-0 items-center"
+                class="flex shrink-0 items-center bg-white px-2 rounded-md"
                 aria-label="CSDO home"
             >
                 <img
@@ -90,20 +88,20 @@
 
             <!-- DESKTOP NAVIGATION -->
             <nav
-                class="hidden items-center gap-1 lg:flex"
+                class="hidden items-center gap-1 lg:flex bg-white/10 backdrop-blur-lg p-2 rounded-2xl text-amber-400"
                 aria-label="Main navigation"
             >
-                <a href="/" class="relative flex  items-center tracking-wider  transition-colors hover:text-blue-400 hover:bg-blue-600/10 py-2 px-4 rounded-md">
+                <a href="/" class="relative flex  items-center tracking-wider  transition-colors hover:text-blue-400 hover:bg-white py-2 px-4 rounded-md">
                     Home
                 </a>
 
-                  <a href="/flights.html" class="relative flex  items-center tracking-wider  transition-colors hover:text-blue-400 hover:bg-blue-600/10 py-2 px-4 rounded-md ">
+                  <a href="/flights.html" class="relative flex  items-center tracking-wider  transition-colors hover:text-blue-400 hover:bg-white py-2 px-4 rounded-md ">
                     Flights
                 </a>
 
                 
 
-                <a href="/hotels.html" class="relative flex  items-center tracking-wider  transition-colors hover:text-blue-400 hover:bg-blue-600/10 py-2 px-4 rounded-md ">
+                <a href="/hotels.html" class="relative flex  items-center tracking-wider  transition-colors hover:text-blue-400 hover:bg-white py-2 px-4 rounded-md ">
                     Hotels
                 </a>
 
@@ -193,31 +191,33 @@
                 </div>
 
 
-                  <a href="/visa.html" class="relative flex  items-center tracking-wider  transition-colors hover:text-blue-400 hover:bg-blue-600/10 py-2 px-4 rounded-md ">
+                  <a href="/visa.html" class="relative flex  items-center tracking-wider  transition-colors hover:text-blue-400 hover:bg-white py-2 px-4 rounded-md ">
                     Visa
                 </a>
 
                 
               
 
-                <a href="/about-us.html" class="relative flex  items-center tracking-wider  transition-colors hover:text-blue-400 hover:bg-blue-600/10 py-2 px-4 rounded-md ">
+                <a href="/about-us.html" class="relative flex  items-center tracking-wider  transition-colors hover:text-blue-400 hover:bg-white py-2 px-4 rounded-md ">
                     About Us
                 </a>
             </nav>
 
             <!-- ACTIONS -->
             <div class="flex shrink-0 items-center gap-2 sm:gap-3">
-
+<!-- href="https://wa.me/919811677746?text=Hello%20MyTravelSwitch%2C%20I%20am%20interested%20in%20your%20travel%20services.%20I%20would%20like%20to%20know%20more%20about%20tour%20packages%2C%20hotel%20bookings%2C%20holiday%20destinations%2C%20and%20travel%20deals.%20Please%20share%20the%20details." -->
                 <a
-                    href="https://wa.me/919811677746?text=Hello%20MyTravelSwitch%2C%20I%20am%20interested%20in%20your%20travel%20services.%20I%20would%20like%20to%20know%20more%20about%20tour%20packages%2C%20hotel%20bookings%2C%20holiday%20destinations%2C%20and%20travel%20deals.%20Please%20share%20the%20details."
+                    id="headerCallButton"
+                    href="tel:+919811677746"
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="WhatsApp Enquiry"
-                    class="group absolute left-3/5 inline-flex min-h-4 -translate-x-1/2 items-center justify-center gap-2 overflow-hidden rounded-md border border-green-600 bg-green-600 px-2 md:px-4 py-1 md:py-2 text-white shadow-md shadow-green-900/20 transition-all duration-300 hover:bg-green-700 hover:shadow-lg hover:shadow-green-900/30 focus-visible:outline-2 focus-visible:outline-offset-4 sm:min-h-10 lg:static lg:translate-x-0 text-xs md:text-sm"
+                    class="group absolute left-3/5 inline-flex min-h-4 -translate-x-1/2 items-center justify-center gap-2 overflow-hidden rounded-md border bg-white/30 backdrop-blur-2xl hover:text-gray-400  px-2 md:px-4 py-1 md:py-2 shadow-md shadow-green-900/20 transition-all duration-300  hover:shadow-lg hover:shadow-green-900/30 focus-visible:outline-2 focus-visible:outline-offset-4 sm:min-h-10 lg:static lg:translate-x-0 text-xs md:text-base"
                 >
-                    <i class="fa-brands fa-whatsapp text-xl md:text-2xl" aria-hidden="true"></i>
+                    <!-- <i class="fa-brands fa-whatsapp text-xl md:text-2xl" aria-hidden="true"></i> -->
+                    <i class="fa-solid fa-phone-volume text-xl"></i>
 
-                    <span class="whitespace-nowrap">WhatsApp </span>
+                    <span class="whitespace-nowrap">+91 9811677746 </span>
                 </a>
 
                 <!-- MOBILE HAMBURGER -->

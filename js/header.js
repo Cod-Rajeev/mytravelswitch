@@ -61,6 +61,108 @@ function initializeHeader(container) {
 
   if (!header) return;
 
+  const navigation = header.querySelector(".site-header__navigation");
+  const mobileMenuElement = header.querySelector("#mobileMenu");
+  const callButton = header.querySelector("#headerCallButton");
+  let lightHeroBackground = false;
+
+  function setHeaderAppearance(solid) {
+    header.classList.toggle("site-header--solid", solid);
+    header.style.backgroundColor = solid ? "#fff" : "transparent";
+    header.style.backgroundImage = "none";
+    header.style.backdropFilter = solid ? "blur(16px)" : "none";
+    header.style.boxShadow = solid
+      ? "0 10px 24px rgb(15 23 42 / 12%)"
+      : "none";
+    navigation.style.color =
+      solid || lightHeroBackground ? "#374151" : "#fff";
+    callButton?.classList.toggle("text-blue-500", solid);
+    callButton?.classList.toggle("text-amber-500", !solid);
+    callButton?.classList.toggle("border-blue-500", solid);
+    callButton?.classList.toggle("border-amber-500", !solid);
+    mobileMenuElement.style.backgroundColor = solid ? "#fff" : "";
+    mobileMenuElement.style.color = solid ? "#374151" : "";
+  }
+
+  function prepareHeroOverlay() {
+    const hero = document.querySelector("body > section, body > main > section");
+
+    if (!hero) return null;
+
+    const heroStyle = window.getComputedStyle(hero);
+    const rgb = heroStyle.backgroundColor
+      .match(/[\d.]+/g)
+      ?.slice(0, 3)
+      .map(Number);
+    lightHeroBackground =
+      rgb?.length === 3 &&
+      (0.2126 * rgb[0] + 0.7152 * rgb[1] + 0.0722 * rgb[2]) / 255 > 0.55;
+
+    const heroImages = Array.from(hero.children).flatMap((child) => {
+      if (child.tagName === "IMG") return [child];
+      if (child.tagName === "PICTURE") {
+        return Array.from(child.querySelectorAll("img"));
+      }
+
+      return [];
+    });
+    const flowingHeroImages = heroImages.filter(
+      (image) =>
+        image.getAttribute("src")?.trim() &&
+        window.getComputedStyle(image).position === "static",
+    );
+    const hasFlowingHeroImage = flowingHeroImages.length > 0;
+    const hasFixedHeroHeight = Array.from(hero.classList).some((className) =>
+      /(?:^|:)h-\[/.test(className),
+    );
+    const fullHeroContent = Array.from(
+      hero.querySelectorAll(".absolute.inset-0"),
+    ).filter((element) => element.textContent.trim());
+
+    return () => {
+      const headerHeight = navigation.offsetHeight;
+      const previousPaddingTop = hero.style.paddingTop;
+      const previousHeight = hero.style.height;
+      hero.style.removeProperty("padding-top");
+      if (hasFlowingHeroImage || hasFixedHeroHeight) {
+        hero.style.removeProperty("height");
+      }
+
+      const basePaddingTop =
+        Number.parseFloat(window.getComputedStyle(hero).paddingTop) || 0;
+      const baseHeight = hero.getBoundingClientRect().height;
+      hero.style.paddingTop = previousPaddingTop;
+      hero.style.paddingTop = `${basePaddingTop + headerHeight}px`;
+
+      if (
+        (hasFlowingHeroImage || hasFixedHeroHeight) &&
+        Number.isFinite(baseHeight)
+      ) {
+        hero.style.height = `${
+          baseHeight + (hasFlowingHeroImage ? 0 : headerHeight)
+        }px`;
+      } else {
+        hero.style.height = previousHeight;
+      }
+
+      flowingHeroImages.forEach((image) => {
+        image.style.translate = `0 -${headerHeight}px`;
+      });
+
+      fullHeroContent.forEach((element) => {
+        element.style.top = `${headerHeight}px`;
+      });
+    };
+  }
+
+  header.style.transition =
+    "background-color 300ms ease, box-shadow 300ms ease, transform 500ms ease-out";
+
+  const updateHeroOffset = prepareHeroOverlay();
+  container.style.height = "0px";
+  updateHeroOffset?.();
+  setHeaderAppearance(window.scrollY > 10);
+
   /* =========================================================
    ACTIVE NAVIGATION LINK
 ========================================================= */
@@ -79,19 +181,19 @@ function initializeHeader(container) {
     }
   });
 
-  /* Reserve space for fixed header. */
-  function updateHeaderSpace() {
-    container.style.height = `${header.offsetHeight}px`;
+  function updateHeroLayout() {
+    container.style.height = "0px";
+    updateHeroOffset?.();
   }
 
-  updateHeaderSpace();
+  updateHeroLayout();
 
-  window.addEventListener("resize", updateHeaderSpace, {
+  window.addEventListener("resize", updateHeroLayout, {
     passive: true,
   });
 
   if ("ResizeObserver" in window) {
-    const headerObserver = new ResizeObserver(updateHeaderSpace);
+    const headerObserver = new ResizeObserver(updateHeroLayout);
     headerObserver.observe(header);
   }
 
@@ -165,7 +267,7 @@ function initializeHeader(container) {
       .querySelector(".services-chevron")
       ?.classList.toggle("rotate-[225deg]", open);
 
-    updateHeaderSpace();
+    updateHeroLayout();
   }
 
   /* MOBILE NAVIGATION */
@@ -197,7 +299,8 @@ function initializeHeader(container) {
       setServicesMenu(false);
     }
 
-    updateHeaderSpace();
+    setHeaderAppearance(open || window.scrollY > 10);
+    updateHeroLayout();
   }
 
   /* Hamburger button */
@@ -275,6 +378,8 @@ function initializeHeader(container) {
         const currentScrollPosition = window.scrollY;
         const mobileMenuOpen =
           menuButton?.getAttribute("aria-expanded") === "true";
+
+        setHeaderAppearance(currentScrollPosition > 10 || mobileMenuOpen);
 
         if (mobileMenuOpen || currentScrollPosition <= 10) {
           header.classList.remove("-translate-y-full");
