@@ -2959,6 +2959,9 @@
   .pt-6 {
     padding-top: calc(var(--spacing) * 6);
   }
+  .pt-7 {
+    padding-top: calc(var(--spacing) * 7);
+  }
   .pt-8 {
     padding-top: calc(var(--spacing) * 8);
   }
@@ -3079,6 +3082,9 @@
   .text-\[28px\] {
     font-size: 28px;
   }
+  .text-\[30px\] {
+    font-size: 30px;
+  }
   .text-\[42px\] {
     font-size: 42px;
   }
@@ -3105,6 +3111,22 @@
   .leading-8 {
     --tw-leading: calc(var(--spacing) * 8);
     line-height: calc(var(--spacing) * 8);
+  }
+  .leading-\[1\.0\] {
+    --tw-leading: 1.0;
+    line-height: 1.0;
+  }
+  .leading-\[1\.2\] {
+    --tw-leading: 1.2;
+    line-height: 1.2;
+  }
+  .leading-\[1\.5\] {
+    --tw-leading: 1.5;
+    line-height: 1.5;
+  }
+  .leading-\[1\.7\] {
+    --tw-leading: 1.7;
+    line-height: 1.7;
   }
   .leading-\[1\.12\] {
     --tw-leading: 1.12;
@@ -4406,6 +4428,9 @@
     .sm\:col-span-4 {
       grid-column: span 4 / span 4;
     }
+    .sm\:mx-0 {
+      margin-inline: 0px;
+    }
     .sm\:mt-2 {
       margin-top: calc(var(--spacing) * 2);
     }
@@ -4601,6 +4626,9 @@
     .sm\:justify-between {
       justify-content: space-between;
     }
+    .sm\:justify-start {
+      justify-content: flex-start;
+    }
     .sm\:gap-1\.5 {
       gap: calc(var(--spacing) * 1.5);
     }
@@ -4705,11 +4733,17 @@
     .sm\:py-20 {
       padding-block: calc(var(--spacing) * 20);
     }
+    .sm\:pt-5 {
+      padding-top: calc(var(--spacing) * 5);
+    }
     .sm\:pt-6 {
       padding-top: calc(var(--spacing) * 6);
     }
     .sm\:pt-7 {
       padding-top: calc(var(--spacing) * 7);
+    }
+    .sm\:pt-10 {
+      padding-top: calc(var(--spacing) * 10);
     }
     .sm\:pt-16 {
       padding-top: calc(var(--spacing) * 16);
@@ -4775,6 +4809,14 @@
     .sm\:text-\[15px\] {
       font-size: 15px;
     }
+    .sm\:leading-6 {
+      --tw-leading: calc(var(--spacing) * 6);
+      line-height: calc(var(--spacing) * 6);
+    }
+    .sm\:leading-\[1\.12\] {
+      --tw-leading: 1.12;
+      line-height: 1.12;
+    }
     .sm\:leading-normal {
       --tw-leading: var(--leading-normal);
       line-height: var(--leading-normal);
@@ -4789,6 +4831,9 @@
     }
     .md\:col-span-2 {
       grid-column: span 2 / span 2;
+    }
+    .md\:mt-0 {
+      margin-top: 0px;
     }
     .md\:mt-3 {
       margin-top: calc(var(--spacing) * 3);
@@ -4918,6 +4963,9 @@
     }
     .md\:py-14 {
       padding-block: calc(var(--spacing) * 14);
+    }
+    .md\:pt-9 {
+      padding-top: calc(var(--spacing) * 9);
     }
     .md\:pb-12 {
       padding-bottom: calc(var(--spacing) * 12);
