@@ -1034,10 +1034,53 @@ Thank you.
         </div>
 
 
-        <!-- HOTEL OPTIONS -->
-        <div class="mt-10">
+       <!-- HOTEL OPTIONS -->
+<div class="mt-10">
 
-            <div class="mx-auto max-w-4xl items-center justify-center text-center">
+    <div class="grid items-center gap-8 lg:grid-cols-[400px_1fr] lg:gap-12  border-b border-dotted border-sky-500 pb-10">
+
+        
+
+        <!-- RIGHT SIDE VIDEO -->
+        <div class="relative mx-auto w-full max-w-[500px] lg:mx-0 lg:max-w-none">
+
+            <!-- VIDEO DECORATION -->
+            <div class="absolute -inset-3 rounded-[28px] bg-sky-100/70 blur-xl"></div>
+
+            <div class="relative overflow-hidden rounded-[24px] border border-slate-200 bg-slate-100 p-1.5 shadow-xl shadow-slate-900/10">
+
+                <video
+                    class="h-[380px] w-full rounded-[19px] object-cover sm:h-[440px] lg:h-[470px]"
+                    autoplay
+                    muted
+                    loop
+                    playsinline
+                    preload="metadata"
+                >
+                    <source src="/images/hotel/hotel1.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+
+            </div>
+
+            <!-- VIDEO LABEL -->
+            <div class="absolute -bottom-4 left-1/2 flex -translate-x-1/2 items-center gap-2 whitespace-nowrap rounded-full border border-slate-200 bg-white px-5 py-2.5 shadow-lg">
+
+                <span class="flex h-2 w-2 rounded-full bg-sky-500"></span>
+
+                <span class="text-[10px] font-bold uppercase tracking-[0.15em] text-slate-700">
+                    Find Your Perfect Stay
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- LEFT CONTENT -->
+        <div>
+
+            <div class="max-w-4xl text-center lg:text-left">
 
                 <span class="text-[10px] font-bold uppercase tracking-[0.25em] text-sky-600">
                     Discover Your Stay
@@ -1048,9 +1091,9 @@ Thank you.
                     <span class="text-sky-600">Travel Plans</span>
                 </h3>
 
-                <div class="mx-auto mt-1 h-1 w-16 rounded-full bg-sky-500"></div>
+                <div class="mx-auto mt-2 h-1 w-16 rounded-full bg-sky-500 lg:mx-0"></div>
 
-                <p class="mt-2 text-xs leading-6 text-slate-600 sm:text-sm text-justify">
+                <p class="mt-4 text-xs leading-6 text-slate-600 sm:text-sm lg:text-justify">
                     Every traveller has different accommodation preferences.
                     Choosing the right hotel depends on your destination, budget,
                     travel dates, location and the facilities you are looking for.
@@ -1059,7 +1102,7 @@ Thank you.
                     make more informed accommodation arrangements.
                 </p>
 
-                <p class="text-xs leading-6 text-slate-600 sm:text-sm text-justify">
+                <p class="mt-2 text-xs leading-6 text-slate-600 sm:text-sm lg:text-justify">
                     Whether you prefer a centrally located hotel, a peaceful
                     property surrounded by nature or a resort with beautiful
                     surroundings, we assist you in exploring suitable stays
@@ -1069,41 +1112,66 @@ Thank you.
             </div>
 
             <!-- HOTEL STYLE OPTIONS -->
-            <div class="mt-10 grid gap-4 sm:grid-cols-3">
+            <div class="mt-7 grid gap-4 sm:grid-cols-3">
 
-                <div class="rounded-2xl border border-slate-200 bg-white p-6 transition duration-300 hover:-translate-y-1 hover:shadow-lg">
+                <!-- CITY HOTELS -->
+                <div class="rounded-2xl border border-slate-200 bg-white p-5 transition duration-300 hover:-translate-y-1 hover:border-sky-300 hover:shadow-lg">
+
                     <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-sky-50 text-sky-600">
                         <i class="fa-solid fa-building text-xl"></i>
                     </div>
-                    <h4 class="mt-5 playfair-bold text-xl text-slate-900">City Hotels</h4>
+
+                    <h4 class="mt-4 playfair-bold text-lg text-slate-900">
+                        City Hotels
+                    </h4>
+
                     <p class="mt-2 text-xs leading-6 text-slate-500">
                         Centrally located accommodation for convenient city access and travel.
                     </p>
+
                 </div>
 
-                <div class="rounded-2xl border border-slate-200 bg-white p-6 transition duration-300 hover:-translate-y-1 hover:shadow-lg">
+                <!-- BEACH RESORTS -->
+                <div class="rounded-2xl border border-slate-200 bg-white p-5 transition duration-300 hover:-translate-y-1 hover:border-sky-300 hover:shadow-lg">
+
                     <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-sky-50 text-sky-600">
                         <i class="fa-solid fa-umbrella-beach text-xl"></i>
                     </div>
-                    <h4 class="mt-5 playfair-bold text-xl text-slate-900">Beach Resorts</h4>
+
+                    <h4 class="mt-4 playfair-bold text-lg text-slate-900">
+                        Beach Resorts
+                    </h4>
+
                     <p class="mt-2 text-xs leading-6 text-slate-500">
                         Beautiful surroundings and relaxing resort accommodation.
                     </p>
+
                 </div>
 
-                <div class="rounded-2xl border border-slate-200 bg-white p-6 transition duration-300 hover:-translate-y-1 hover:shadow-lg">
+                <!-- NATURE RETREATS -->
+                <div class="rounded-2xl border border-slate-200 bg-white p-5 transition duration-300 hover:-translate-y-1 hover:border-sky-300 hover:shadow-lg">
+
                     <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-sky-50 text-sky-600">
                         <i class="fa-solid fa-mountain-sun text-xl"></i>
                     </div>
-                    <h4 class="mt-5 playfair-bold text-xl text-slate-900">Nature Retreats</h4>
+
+                    <h4 class="mt-4 playfair-bold text-lg text-slate-900">
+                        Nature Retreats
+                    </h4>
+
                     <p class="mt-2 text-xs leading-6 text-slate-500">
                         Peaceful stays surrounded by beautiful natural landscapes.
                     </p>
+
                 </div>
 
             </div>
 
         </div>
+
+    </div>
+
+</div>
 
 
         <!-- LUXURY & BUDGET HOTELS -->
@@ -1227,33 +1295,55 @@ Thank you.
 
         <!-- CHECK-IN & STAY PLANNING -->
         <div class="mt-10">
-
-            <div class="max-w-2xl">
-
-                <span class="text-[10px] font-bold uppercase tracking-[0.25em] text-sky-600">
-                    Prepare For Your Stay
-                </span>
-
-                <h3 class="mt-4 playfair-bold text-3xl leading-tight text-slate-900 sm:text-4xl">
-                    Plan Your Stay With
-                    <span class="text-sky-600">Greater Convenience</span>
-                </h3>
-
-                <p class="mt-5 text-justify text-xs leading-6 text-slate-600 sm:text-sm ">
-                    A comfortable hotel experience starts with proper planning.
-                    Selecting your destination, check-in and check-out dates,
-                    number of guests and required rooms helps you organise your
-                    accommodation more efficiently. <strong class="text-sky-600">MyTravelSwitch</strong>
-                    helps you with hotel booking enquiries so you can explore
-                    suitable options before finalising your stay.
-                </p>
-
-                <p class="mt-3 text-justify text-xs leading-6 text-slate-600 sm:text-sm ">
-                    Before confirming a reservation, travellers should check
-                    the hotel's room facilities, location, check-in policies,
-                    cancellation terms and other applicable booking conditions.
-                </p>
-
+            <div class="mt-12 grid items-center gap-8 lg:grid-cols-[1fr_550px] lg:gap-12">
+            
+                <!-- LEFT CONTENT -->
+                <div class="max-w-2xl">
+                
+                    <span class="text-[10px] font-bold uppercase tracking-[0.25em] text-sky-600">
+                        Prepare For Your Stay
+                    </span>
+                
+                    <h3 class="mt-4 playfair-bold text-3xl leading-tight text-slate-900 sm:text-4xl">
+                        Plan Your Stay With
+                        <span class="text-sky-600">Greater Convenience</span>
+                    </h3>
+                
+                    <p class="mt-5 text-justify text-xs leading-6 text-slate-600 sm:text-sm">
+                        A comfortable hotel experience starts with proper planning.
+                        Selecting your destination, check-in and check-out dates,
+                        number of guests and required rooms helps you organise your
+                        accommodation more efficiently. <strong class="text-sky-600">MyTravelSwitch</strong>
+                        helps you with hotel booking enquiries so you can explore
+                        suitable options before finalising your stay.
+                    </p>
+                
+                    <p class="mt-3 text-justify text-xs leading-6 text-slate-600 sm:text-sm">
+                        Before confirming a reservation, travellers should check
+                        the hotel's room facilities, location, check-in policies,
+                        cancellation terms and other applicable booking conditions.
+                    </p>
+                
+                </div>
+            
+                <!-- RIGHT IMAGE -->
+                <div class="relative mx-auto w-full">
+                
+                    <div class="absolute -inset-3 rounded-[28px] bg-sky-100/70 blur-xl"></div>
+                
+                    <div class="relative overflow-hidden rounded-[24px] border border-slate-200 bg-amber-500 p-1.5 shadow-xl shadow-slate-900/10">
+                    
+                        <img
+                            src="/images/hotel/hotel2.png"
+                            alt="Family enjoying a beautiful hotel resort vacation"
+                            class="h-[260px] w-full rounded-[19px] object-cover sm:h-[320px] lg:h-[350px]"
+                            loading="lazy"
+                        >
+                    
+                    </div>
+                
+                </div>
+            
             </div>
 
             <!-- TIMELINE -->
@@ -1397,68 +1487,164 @@ Thank you.
         </div>
 
 
-        <!-- FINAL CTA -->
-        <div class="relative mt-10 overflow-hidden rounded-2xl bg-[#eaf5fb] px-5 py-12 sm:px-10 sm:py-16">
+       
+    </div>
 
-            <div class="pointer-events-none absolute -right-20 -top-20 h-72 w-72 rounded-full border-[35px] border-white/60"></div>
-            <div class="pointer-events-none absolute -bottom-28 -left-20 h-72 w-72 rounded-full border-[35px] border-white/60"></div>
 
-            <div class="relative mx-auto max-w-3xl text-center">
 
-                <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-white text-sky-600 shadow-md">
-                    <i class="fa-solid fa-key text-2xl"></i>
-                </div>
 
-                <span class="mt-5 block text-[10px] font-bold uppercase tracking-[0.25em] text-sky-600">
-                    Your Perfect Stay Starts Here
-                </span>
 
-                <h3 class="mt-4 playfair-bold text-3xl leading-tight text-slate-900 sm:text-4xl lg:text-5xl">
-                    Choose Your Stay.
-                    <span class="text-sky-600">We Help You Find The Right Place.</span>
-                </h3>
+    <!-- PREMIUM DARK HOTEL CTA -->
+<section class="relative mt-10 overflow-hidden rounded-[28px] border border-slate-700/60 bg-[#081827] shadow-2xl shadow-slate-950/15">
 
-                <p class="mt-5 text-xs leading-6 text-slate-600 sm:text-sm ">
-                    From comfortable hotel rooms to beautiful holiday resorts,
-                    <strong class="font-semibold text-sky-600">MyTravelSwitch</strong>
-                    is here to assist with your accommodation plans. Share your
-                    destination, travel dates and room requirements to explore
-                    suitable hotel options for your next journey.
-                </p>
+    <!-- BACKGROUND GLOW -->
+    <div class="pointer-events-none absolute -right-20 -top-32 h-96 w-96 rounded-full bg-amber-500/[0.07] blur-[100px]"></div>
+    <div class="pointer-events-none absolute -bottom-32 left-1/3 h-80 w-80 rounded-full bg-sky-500/[0.08] blur-[100px]"></div>
 
-                <div class="mt-8 flex flex-col justify-center gap-3 sm:flex-row sm:gap-4">
+    <div class="relative grid items-center gap-8 px-5 lg:grid-cols-2 lg:gap-12 lg:px-10">
 
-                    <a href="https://wa.me/919811677746?text=Hello%20MyTravelSwitch%2C%20I%20am%20interested%20in%20hotel%20booking.%20Please%20help%20me%20explore%20suitable%20hotels%20and%20room%20options."
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       class="inline-flex items-center justify-center gap-3 rounded-xl bg-[#16a34a] px-6 py-3.5 text-sm font-bold text-white shadow-lg transition duration-300 hover:-translate-y-1 hover:bg-green-700">
+        <!-- LEFT IMAGE -->
+        <div class="relative">
 
-                        <i class="fa-brands fa-whatsapp text-xl"></i>
-                        Chat on WhatsApp
-                        <i class="fa-solid fa-arrow-right text-xs"></i>
+            <div class="relative h-[260px] overflow-hidden rounded-[22px] border border-white/10 sm:h-[340px] lg:h-[360px]">
 
-                    </a>
+                <img
+                    src="/images/hotel/hotel4.jpg"
+                    alt="Luxury family resort vacation"
+                    class="h-full w-full object-cover transition duration-700 hover:scale-105"
+                >
 
-                    <a href="tel:+919811677746"
-                       class="inline-flex items-center justify-center gap-3 rounded-xl border border-sky-200 bg-white px-6 py-3.5 text-sm font-bold text-slate-800 transition duration-300 hover:-translate-y-1 hover:border-sky-500 hover:bg-sky-50">
+                <!-- IMAGE CAPTION -->
+                <div class="absolute bottom-0 left-5 bg-black/60 px-4 py-1 rounded-t-md">
 
-                        <i class="fa-solid fa-phone text-sky-600"></i>
-                        +91 9811677746
+                    <span class="text-[10px] font-semibold uppercase tracking-[0.25em] text-amber-300">
+                        Experience The Difference
+                    </span>
 
-                    </a>
+                    <h4 class="playfair-bold text-2xl text-white sm:text-3xl">
+                        Stay Somewhere Special.
+                    </h4>
 
                 </div>
 
-                <div class="mt-8 flex items-center justify-center gap-3 text-xs font-medium text-slate-500">
-                    <i class="fa-solid fa-hotel text-sky-600"></i>
-                    Let's make your next stay memorable.
+            </div>
+
+            <!-- FLOATING DETAIL -->
+            <div class="absolute -bottom-8 right-4 flex items-center gap-3 rounded-xl border border-white/10 bg-[#10283b] px-4 py-3 shadow-xl sm:-right-12">
+
+                <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-amber-400/10 text-amber-300">
+                    <i class="fa-solid fa-key text-lg"></i>
+                </div>
+
+                <div>
+                    <p class="text-[9px] font-bold uppercase tracking-widest text-amber-300">
+                        MyTravelSwitch
+                    </p>
+
+                    <p class="mt-1 text-xs font-semibold text-white">
+                        Your Stay, Your Way
+                    </p>
                 </div>
 
             </div>
 
         </div>
 
+
+        <!-- RIGHT CONTENT -->
+        <div class="px-1 py-5 sm:px-3 lg:py-8">
+
+            <!-- LABEL -->
+            <div class="flex items-center gap-3">
+
+                <span class="h-px w-9 bg-amber-400"></span>
+
+                <span class="text-[10px] font-bold uppercase tracking-[0.25em] text-amber-300">
+                    Your Perfect Stay Starts Here
+                </span>
+
+            </div>
+
+            <!-- HEADING -->
+            <h3 class="mt-5 playfair-bold text-3xl leading-tight text-white sm:text-4xl lg:text-[42px]">
+                Find Your Place.
+                <span class="block text-amber-500">Feel At Home.</span>
+            </h3>
+
+            <!-- DESCRIPTION -->
+            <p class="mt-5 text-justify text-xs leading-7 text-slate-300 sm:text-sm">
+                From elegant city hotels to peaceful holiday resorts,
+                <strong class="font-semibold text-amber-500">MyTravelSwitch</strong>
+                helps you explore accommodation options that suit your
+                destination, preferences and travel plans. Let us help
+                make your next stay a memorable part of your journey.
+            </p>
+
+            <!-- FEATURES -->
+            <div class="mt-6 grid grid-cols-2 gap-x-5 gap-y-4">
+
+                <div class="flex items-center gap-3">
+                    <i class="fa-solid fa-hotel text-amber-500"></i>
+                    <span class="text-xs font-medium text-slate-200">Hotel Options</span>
+                </div>
+
+                <div class="flex items-center gap-3">
+                    <i class="fa-solid fa-umbrella-beach text-amber-500"></i>
+                    <span class="text-xs font-medium text-slate-200">Holiday Resorts</span>
+                </div>
+
+                <div class="flex items-center gap-3">
+                    <i class="fa-solid fa-calendar-check text-amber-500"></i>
+                    <span class="text-xs font-medium text-slate-200">Stay Planning</span>
+                </div>
+
+                <div class="flex items-center gap-3">
+                    <i class="fa-solid fa-headset text-amber-500"></i>
+                    <span class="text-xs font-medium text-slate-200">Booking Assistance</span>
+                </div>
+
+            </div>
+
+            <!-- DIVIDER -->
+            <div class="my-7 h-px bg-white/10"></div>
+
+            <!-- BUTTONS -->
+            <div class="flex flex-col gap-3 sm:flex-row">
+
+                <a
+                    href="https://wa.me/919811677746?text=Hello%20MyTravelSwitch%2C%20I%20am%20interested%20in%20hotel%20booking.%20Please%20help%20me%20explore%20suitable%20hotels%20and%20room%20options."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center justify-center gap-3 rounded-xl bg-amber-500 px-5 py-3.5 text-sm font-bold text-slate-950 shadow-lg shadow-amber-500/10 transition duration-300 hover:-translate-y-1 hover:bg-amber-700">
+
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                    Enquire on WhatsApp
+                    <i class="fa-solid fa-arrow-right text-xs"></i>
+
+                </a>
+
+                <a
+                    href="tel:+919811677746"
+                    class="inline-flex items-center justify-center gap-3 rounded-xl border border-white/15 bg-white/[0.05] px-5 py-3.5 text-sm font-bold text-white transition duration-300 hover:-translate-y-1 hover:border-amber-300/50 hover:bg-white/10">
+
+                    <i class="fa-solid fa-phone text-amber-500"></i>
+                    +91 9811677746
+
+                </a>
+
+            </div>
+
+            <!-- BOTTOM TEXT -->
+            <p class="mt-6 text-[11px] font-medium tracking-wide text-slate-400">
+                <i class="fa-solid fa-star mr-2 text-amber-500"></i>
+                Let's make your next stay memorable.
+            </p>
+
+        </div>
+
     </div>
+
+</section>
 
 </section>
 
