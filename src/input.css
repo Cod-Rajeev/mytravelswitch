@@ -256,3 +256,74 @@ body {
     font-weight: 900;
     font-style: italic;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================================
+   GLOBAL SCROLL REVEAL
+   Niche se upar aayega
+========================================================= */
+
+.reveal-up {
+    opacity: 0;
+    transform: translate3d(0, 70px, 0);
+
+    transition:
+        opacity 0.75s ease,
+        transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+
+    will-change: opacity, transform;
+}
+
+.reveal-up.is-visible {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+}
+
+
+/* =========================================================
+   EXTRA SLOW VERSION
+========================================================= */
+
+.reveal-up-slow {
+    opacity: 0;
+    transform: translate3d(0, 100px, 0);
+
+    transition:
+        opacity 4s ease,
+        transform 3s cubic-bezier(0.22, 1, 0.36, 1);
+
+    will-change: opacity, transform;
+}
+
+.reveal-up-slow.is-visible {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    .reveal-up,
+    .reveal-up-slow {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}

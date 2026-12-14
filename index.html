@@ -28,49 +28,48 @@
 
 
 
-<!-- HERO -->
-<section class="relative w-full overflow-hidden bg-black">
 
-    <!-- MOBILE HERO IMAGE -->
-    <!-- <img
-        src="/images/hero-mobail.png"
-        alt="My Travel Switch"
-        class="block md:hidden  w-full"
-    > -->
+<!-- =========================================================
+     MYTRAVELSWITCH PREMIUM HERO SECTION
+========================================================= -->
 
-    <!-- TABLET & PC HERO IMAGE -->
+<section id="travel-hero" class="relative isolate w-full overflow-hidden bg-black">
+
+    <!-- HERO IMAGE -->
     <img
         src="/images/hero4.png"
         alt="My Travel Switch"
-        class=" min-h-[300px] md:min-h-[650px] w-full object-cover"
+        class="absolute inset-0 h-full min-h-[520px] w-full object-cover "
     >
 
-    <!-- GRADIENT OVERLAY -->
-    <div class="absolute inset-0 bg-gradient-to-b from-black/50 via-black/50 to-black/40 "></div>
+    <!-- DARK OVERLAY -->
+    <div class="absolute inset-0 bg-gradient-to-r from-black/60 via-black/55 to-black/55"></div>
 
-    <!-- HERO CONTENT -->
-    <div class="absolute inset-0 z-10 flex items-center">
 
-        <div class="flex w-full items-center justify-between gap-2 px-2 sm:gap-3 sm:px-6 md:px-8 lg:px-12 xl:px-16">
+    <!-- =====================================================
+         MAIN HERO CONTENT
+    ====================================================== -->
 
-            <!-- LEFT CONTENT -->
-            <div class="w-[51%] sm:w-[55%] md:w-[55%] text-white order-1">
+    <div class="relative z-10 mx-auto grid min-h-0 w-full grid-cols-1 items-center gap-4 pb-5 pt-9 md:grid-cols-[1fr_260px] md:gap-5 lg:grid-cols-[1fr_300px] px-4 sm:px-8 md:px-10 lg:px-14 xl:px-20">
 
-                <h1 class="italic-semibold text-[7px] md:text-sm text-blue-600 bg-white p-1 px-2 rounded-md w-fit">Travel made simple, memories made priceless...</h1>
+        <!-- LEFT CONTENT -->
+         <div class="w-[51%] sm:w-[55%] md:w-[75%] text-white order-1">
 
-                <h1 class="text-[13px] sm:text-xl md:text-2xl lg:text-4xl xl:text-5xl playfair-bold leading-tight">
+                <h1 class="italic-semibold text-[7px] md:text-sm text-blue-600 bg-white p-1 px-2 rounded-md w-fit reveal-up-slow">Travel made simple, memories made priceless...</h1>
+
+                <h1 class="text-[13px] sm:text-xl md:text-2xl lg:text-4xl xl:text-5xl playfair-bold leading-tight reveal-up-slow">
                     Welcome To
                     <span class="block text-amber-500">
                         My Travel Switch
                     </span>
                 </h1>
 
-                <p class="mt-1 sm:mt-2 md:mt-3 lg:mt-4 max-w-2xl text-[7px] sm:text-[10px] md:text-xs lg:text-[13px] xl:text-sm poppins-medium leading-2.5 md:leading-5 lg:leading-6 text-gray-200 text-justify">
+                <p class="mt-1 sm:mt-2 md:mt-3 lg:mt-4 max-w-2xl text-[7px] sm:text-[10px] md:text-xs lg:text-[13px] xl:text-sm poppins-medium leading-2.5 md:leading-5 lg:leading-6 text-gray-200 text-justify reveal-up-slow">
                     Discover the world with MyTravelSwitch! From exciting tour packages and unforgettable holidays to comfortable hotel bookings and complete travel solutions, we make every journey easy, enjoyable, and memorable. Your perfect getaway starts here!
                 </p>
 
                 <!-- TRAVEL SERVICES TAGS -->
-                <div class="mt-2 sm:mt-4 flex flex-wrap items-center gap-1 sm:gap-2 lg:mt-5">
+                <!-- <div class="mt-2 sm:mt-4 flex flex-wrap items-center gap-1 sm:gap-2 lg:mt-5">
 
                     <span class="inline-flex items-center gap-1 rounded-md border border-sky-400/30 bg-sky-400/10 px-1.5 py-1 sm:gap-1.5 sm:rounded-lg sm:px-3 sm:py-2 text-[6.5px] sm:text-xs poppins-semibold tracking-wide text-sky-300 shadow-sm backdrop-blur-md transition duration-300 hover:bg-sky-400/20">
                         <i class="fa-solid fa-map-location-dot text-[7px] sm:text-sm text-sky-400"></i>
@@ -102,14 +101,14 @@
                         Travel Assistance
                     </span>
 
-                </div>
+                </div> -->
 
                 <!-- BUTTONS -->
-                <div class="mt-2 sm:mt-4 md:mt-5 lg:mt-7 xl:mt-10 flex flex-row items-center gap-1.5 sm:gap-3 md:gap-4 lg:gap-6 xl:gap-8">
+                <div class="mt-2 sm:mt-4 md:mt-7 flex flex-row items-center gap-1.5 sm:gap-3 md:gap-4 lg:gap-6 xl:gap-8">
 
                     <a
                         href="tel:+919811677746"
-                        class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-2 py-1.5 sm:py-2 md:py-3 md:px-6 text-[8px] sm:text-[10px] md:text-xs lg:text-sm xl:text-base poppins-bold text-white outline outline-1 outline-white transition-all duration-300 hover:scale-105"
+                        class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-2 py-1.5 sm:py-2 md:py-3 md:px-6 text-[8px] sm:text-[10px] md:text-xs lg:text-sm xl:text-base poppins-bold text-white outline outline-1 outline-white transition-all duration-300 hover:scale-105 reveal-up-slow"
                     >
                             <i class="fa-solid fa-phone text-[8px] sm:text-base"></i>
                         +91 9811677746
@@ -120,7 +119,7 @@
                         target="_blank"
                         rel="noopener noreferrer"
                         aria-label="WhatsApp Enquiry"
-                        class="inline-flex items-center justify-center gap-1 whitespace-nowrap rounded-md bg-green-600 px-2 py-1.5 sm:py-2 md:py-3 md:px-5 text-[8px] sm:text-[10px] md:text-xs lg:text-sm xl:text-base playfair-bold text-white transition-all duration-300 shadow-md shadow-green-500/30 hover:bg-green-700 hover:shadow-lg hover:shadow-green-500/40"
+                        class="inline-flex items-center justify-center gap-1 whitespace-nowrap rounded-md bg-green-600 px-2 py-1.5 sm:py-2 md:py-3 md:px-5 text-[8px] sm:text-[10px] md:text-xs lg:text-sm xl:text-base playfair-bold text-white transition-all duration-300 shadow-md shadow-green-500/30 hover:bg-green-700 hover:shadow-lg hover:shadow-green-500/40 reveal-up-slow"
                     >
                         <i class="fa-brands fa-whatsapp text-[11px] sm:text-lg md:text-2xl"></i>
                         <span>WhatsApp</span>
@@ -131,187 +130,407 @@
             </div>
 
 
-            
-            <!-- RIGHT SIDE TRAVEL ENQUIRY FORM -->
-            <div class="w-[44%] sm:w-[38%] lg:w-[35%] max-w-md shrink-0 order-2">
-            
-                <div class="rounded-lg border border-white bg-white/10 p-2 sm:rounded-2xl sm:p-4 lg:p-5 shadow-2xl backdrop-blur-xl">
-                
-                    <div class="mb-1.5 sm:mb-4">
-                    
-                        <h3 class="text-[10px] sm:text-lg md:text-2xl playfair-bold text-white">
-                            <i class="fa-solid fa-plane-departure text-xs sm:text-2xl text-amber-500"></i>
-                            Plan Your Trip
-                        </h3>
-                        <p class="mt-1 hidden text-sm text-gray-200 sm:block">
-                            Share your details and we’ll get in touch.
-                        </p>
-                    </div>
-                
-                    <form id="travelEnquiryForm" class="space-y-2.5 sm:space-y-5">
-                    
-                        <!-- ROW 1: NAME + MOBILE -->
-                        <div class="grid grid-cols-2 gap-1.5 sm:gap-3">
-                        
-                            <div class="min-w-0">
-                                <label for="travelName" class="mb-0.5 block text-[8px] font-medium text-white sm:mb-1.5 sm:text-sm">
-                                    <i class="fa-regular fa-user mr-1 text-sky-400"></i> Name
-                                </label>
-                                <input
-                                    type="text"
-                                    id="travelName"
-                                    placeholder="Your name"
-                                    required
-                                    class="min-w-0 w-full rounded-md border border-white bg-white/10 px-1.5 py-1 text-[8px] text-white placeholder-white outline-none transition focus:border-sky-400 focus:ring-1 focus:ring-sky-400 sm:rounded-lg sm:px-3 sm:py-2.5 sm:text-sm"
-                                >
-                            </div>
-                        
-                            <div class="min-w-0">
-                                <label for="travelMobile" class="mb-0.5 block text-[8px] font-medium text-white sm:mb-1.5 sm:text-sm">
-                                    <i class="fa-solid fa-phone mr-1 text-sky-400"></i> Mobile
-                                </label>
-                                <input
-                                    type="tel"
-                                    id="travelMobile"
-                                    placeholder="10-digit number"
-                                    pattern="[0-9]{10}"
-                                    maxlength="10"
-                                    inputmode="numeric"
-                                    required
-                                    class="min-w-0 w-full rounded-md border border-white bg-white/10 px-1.5 py-1 text-[8px] text-white placeholder-white outline-none transition focus:border-sky-400 focus:ring-1 focus:ring-sky-400 sm:rounded-lg sm:px-3 sm:py-2.5 sm:text-sm"
-                                >
-                            </div>
-                        
-                        </div>
-                    
-                        <!-- ROW 2: EMAIL + DATE -->
-                        <div class="grid grid-cols-2 gap-1.5 sm:gap-3">
-                        
-                            <div class="min-w-0">
-                                <label for="travelEmail" class="mb-0.5 block text-[8px] font-medium text-white sm:mb-1.5 sm:text-sm">
-                                    <i class="fa-regular fa-envelope mr-1 text-sky-400"></i> Email
-                                </label>
-                                <input
-                                    type="email"
-                                    id="travelEmail"
-                                    placeholder="Your email"
-                                    required
-                                    class="min-w-0 w-full rounded-md border border-white bg-white/10 px-1.5 py-1 text-[8px] text-white placeholder-white outline-none transition focus:border-sky-400 focus:ring-1 focus:ring-sky-400 sm:rounded-lg sm:px-3 sm:py-2.5 sm:text-sm"
-                                >
-                            </div>
-                        
-                            <div class="min-w-0">
-                                <label for="travelDate" class="mb-0.5 block text-[8px] font-medium text-white sm:mb-1.5 sm:text-sm">
-                                    <i class="fa-regular fa-calendar-days mr-1 text-sky-400"></i> Travel Date
-                                </label>
-                                <input
-                                    type="date"
-                                    id="travelDate"
-                                    required
-                                    class="min-w-0 w-full rounded-md border border-white bg-white/10 px-1 py-1 text-[7px] text-white outline-none transition focus:border-sky-400 focus:ring-1 focus:ring-sky-400 [color-scheme:dark] sm:rounded-lg sm:px-3 sm:py-2.5 sm:text-sm"
-                                >
-                            </div>
-                        
-                        </div>
-                    
-                        <!-- SUBMIT BUTTON -->
-                        <button
-                            type="submit"
-                            class="flex w-full items-center justify-center gap-1 rounded-md bg-green-600 px-2 py-1.5 text-[8px] poppins-bold text-white shadow-lg shadow-sky-500/20 transition duration-300 hover:bg-green-700 outline outline-white cursor-pointer sm:gap-2 sm:rounded-lg sm:px-4 sm:py-3 sm:text-sm"
-                        >
-                            <i class="fa-brands fa-whatsapp text-[8px] sm:text-lg"></i>
-                            Submit Enquiry
-                            <span>↗</span>
-                        </button>
 
+        <!-- =================================================
+             RIGHT SIDE: TRAVEL SERVICES
+        ================================================== -->
 
-                        <!-- PRIVACY -->
-                            <p class="flex items-center justify-center gap-1.5 text-center text-xs text-white">
+        <div class="order-2 flex w-full flex-col justify-center gap-2 md:items-end">
 
-                                <i class="fa-solid fa-lock text-white"></i>
+            <!-- SERVICE 1 -->
+            <div class="hero-service flex w-full items-center gap-3 rounded-xl border border-sky-400/30 bg-sky-950/55 px-3 py-1.5 shadow-lg backdrop-blur-md transition-all duration-300 hover:translate-x-[-6px] hover:border-sky-400 hover:bg-sky-900/70 md:max-w-[270px]">
 
-                                Your details are safe with us.
-
-                            </p>
-                    
-                    </form>
-                
-                    <!-- OR DIVIDER -->
-                    <!-- <div class="my-1 flex items-center gap-1 sm:my-3 sm:gap-3">
-                        <div class="h-px flex-1 bg-white/20"></div>
-                        <span class="text-[6px] font-semibold text-gray-200 sm:text-xs">OR CONTACT US</span>
-                        <div class="h-px flex-1 bg-white/20"></div>
-                    </div> -->
-                
-                    <!-- WHATSAPP + CALL BUTTONS SAME ROW -->
-                    <!-- <div class="grid grid-cols-2 gap-1.5 sm:gap-3">
-                    
-                        <a
-                            href="https://wa.me/919811677746?text=Hello%20MyTravelSwitch%2C%20I%20am%20interested%20in%20your%20travel%20services.%20I%20would%20like%20to%20know%20more%20about%20tour%20packages%2C%20hotel%20bookings%2C%20holiday%20destinations%2C%20and%20travel%20deals.%20Please%20share%20the%20details."
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            aria-label="WhatsApp Enquiry"
-                            class="flex min-w-0 items-center justify-center gap-1 whitespace-nowrap rounded-md bg-green-500 px-1 py-1.5 text-[7px] poppins-bold text-white shadow-md transition hover:bg-green-600 sm:gap-2 sm:rounded-lg sm:px-2 sm:py-3 sm:text-sm"
-                        >
-                            <i class="fa-brands fa-whatsapp text-[8px] sm:text-lg"></i>
-                            WhatsApp
-                        </a>
-                    
-                        <a
-                            href="tel:+919811677746"
-                            aria-label="Call MyTravelSwitch"
-                            class="flex min-w-0 items-center justify-center gap-1 whitespace-nowrap rounded-md border border-white bg-sky-500/15 px-1 py-1.5 text-[7px] poppins-bold text-white transition hover:bg-sky-500 sm:gap-2 sm:rounded-lg sm:px-2 sm:py-3 sm:text-sm"
-                        >
-                            <i class="fa-solid fa-phone text-[8px] sm:text-base"></i>
-                            <span class="sm:hidden">Call</span>
-                            <span class="hidden sm:inline">+91 9811677746</span>
-                        </a>
-                    
-                    </div>
-                 -->
+                <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-sky-500/20 text-sky-400 sm:h-12 sm:w-12">
+                    <i class="fa-solid fa-map-location-dot text-xl sm:text-2xl"></i>
                 </div>
+
+                <div>
+                    <h3 class="text-xs font-bold text-white sm:text-sm">Tour Packages</h3>
+                    <p class="mt-0.5 text-[9px] text-sky-200 sm:text-[11px]">Explore amazing destinations</p>
+                </div>
+
+                <i class="fa-solid fa-arrow-right ml-auto text-xs text-sky-400"></i>
+            </div>
+
+
+            <!-- SERVICE 2 -->
+            <div class="hero-service flex w-full items-center gap-3 rounded-xl border border-amber-400/30 bg-amber-950/55 px-3 py-1.5 shadow-lg backdrop-blur-md transition-all duration-300 hover:translate-x-[-6px] hover:border-amber-400 hover:bg-amber-900/70 md:max-w-[270px]">
+
+                <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-amber-500/20 text-amber-400 sm:h-12 sm:w-12">
+                    <i class="fa-solid fa-hotel text-xl sm:text-2xl"></i>
+                </div>
+
+                <div>
+                    <h3 class="text-xs font-bold text-white sm:text-sm">Hotel Booking</h3>
+                    <p class="mt-0.5 text-[9px] text-amber-200 sm:text-[11px]">Comfortable stays everywhere</p>
+                </div>
+
+                <i class="fa-solid fa-arrow-right ml-auto text-xs text-amber-400"></i>
+            </div>
+
+
+            <!-- SERVICE 3 -->
+            <div class="hero-service flex w-full items-center gap-3 rounded-xl border border-cyan-400/30 bg-cyan-950/55 px-3 py-1.5 shadow-lg backdrop-blur-md transition-all duration-300 hover:translate-x-[-6px] hover:border-cyan-400 hover:bg-cyan-900/70 md:max-w-[270px]">
+
+                <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-cyan-500/20 text-cyan-400 sm:h-12 sm:w-12">
+                    <i class="fa-solid fa-plane-departure text-xl sm:text-2xl"></i>
+                </div>
+
+                <div>
+                    <h3 class="text-xs font-bold text-white sm:text-sm">Flight Booking</h3>
+                    <p class="mt-0.5 text-[9px] text-cyan-200 sm:text-[11px]">Easy and convenient flights</p>
+                </div>
+
+                <i class="fa-solid fa-arrow-right ml-auto text-xs text-cyan-400"></i>
+            </div>
+
+
+            <!-- SERVICE 4 -->
+            <div class="hero-service flex w-full items-center gap-3 rounded-xl border border-violet-400/30 bg-violet-950/55 px-3 py-1.5 shadow-lg backdrop-blur-md transition-all duration-300 hover:translate-x-[-6px] hover:border-violet-400 hover:bg-violet-900/70 md:max-w-[270px]">
+
+                <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-violet-500/20 text-violet-400 sm:h-12 sm:w-12">
+                    <i class="fa-solid fa-passport text-xl sm:text-2xl"></i>
+                </div>
+
+                <div>
+                    <h3 class="text-xs font-bold text-white sm:text-sm">Visa Assistance</h3>
+                    <p class="mt-0.5 text-[9px] text-violet-200 sm:text-[11px]">Smooth visa guidance</p>
+                </div>
+
+                <i class="fa-solid fa-arrow-right ml-auto text-xs text-violet-400"></i>
+            </div>
+
+
+            <!-- SERVICE 5 -->
+            <!-- <div class="hero-service flex w-full items-center gap-3 rounded-xl border border-emerald-400/30 bg-emerald-950/55 px-3 py-2.5 shadow-lg backdrop-blur-md transition-all duration-300 hover:translate-x-[-6px] hover:border-emerald-400 hover:bg-emerald-900/70 sm:py-3 md:max-w-[270px]">
+
+                <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-emerald-500/20 text-emerald-400 sm:h-12 sm:w-12">
+                    <i class="fa-solid fa-umbrella-beach text-xl sm:text-2xl"></i>
+                </div>
+
+                <div>
+                    <h3 class="text-xs font-bold text-white sm:text-sm">Holiday Packages</h3>
+                    <p class="mt-0.5 text-[9px] text-emerald-200 sm:text-[11px]">Make memories worldwide</p>
+                </div>
+
+                <i class="fa-solid fa-arrow-right ml-auto text-xs text-emerald-400"></i>
+            </div> -->
+
+
+            <!-- SERVICE 6 -->
+            <div class="hero-service flex w-full items-center gap-3 rounded-xl border border-rose-400/30 bg-rose-950/55 px-3 py-1.5 shadow-lg backdrop-blur-md transition-all duration-300 hover:translate-x-[-6px] hover:border-rose-400 hover:bg-rose-900/70 md:max-w-[270px]">
+
+                <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-rose-500/20 text-rose-400 sm:h-12 sm:w-12">
+                    <i class="fa-solid fa-headset text-xl sm:text-2xl"></i>
+                </div>
+
+                <div>
+                    <h3 class="text-xs font-bold text-white sm:text-sm">Travel Assistance</h3>
+                    <p class="mt-0.5 text-[9px] text-rose-200 sm:text-[11px]">Support throughout your journey</p>
+                </div>
+
+                <i class="fa-solid fa-arrow-right ml-auto text-xs text-rose-400"></i>
             </div>
 
         </div>
+
+
+        <!-- =================================================
+             BOTTOM: WHITE ENQUIRY FORM
+        ================================================== -->
+
+        <div class="order-3 col-span-1 w-full md:col-span-2">
+
+            <div class="rounded-t-xl border border-blue-500 bg-white px-5 py-2">
+
+                <!-- FORM HEADING -->
+                <div class="mb-2 flex items-center gap-2">
+
+                    <i class="fa-solid fa-plane-departure text-lg text-sky-600 sm:text-xl"></i>
+
+                    <h3 class="playfair-bold text-base text-gray-900 sm:text-xl">
+                        Plan Your Trip
+                    </h3>
+
+                    <span class="hidden text-xs text-gray-500 sm:inline">
+                        — Share your details and we'll get in touch.
+                    </span>
+
+                </div>
+
+
+                <!-- FORM -->
+                <form id="travelEnquiryForm" class="grid grid-cols-2 gap-2 sm:grid-cols-4 sm:gap-3 lg:grid-cols-[1.2fr_1fr_1.2fr_1fr_0.9fr] lg:items-end">
+
+                    <!-- NAME -->
+                    <div class="min-w-0">
+                        <label for="travelName" class="mb-1 block text-[10px] font-semibold text-gray-700 sm:text-xs">
+                            <i class="fa-regular fa-user mr-1 text-sky-600"></i>
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="travelName"
+                            placeholder="Enter your name"
+                            required
+                            class="w-full rounded-lg border border-gray-300 bg-gray-50 px-3 py-2.5 text-xs text-gray-800 outline-none transition placeholder:text-gray-400 focus:border-sky-500 focus:bg-white focus:ring-1 focus:ring-sky-100 sm:py-3 sm:text-sm"
+                        >
+                    </div>
+
+
+                    <!-- MOBILE -->
+                    <div class="min-w-0">
+                        <label for="travelMobile" class="mb-1 block text-[10px] font-semibold text-gray-700 sm:text-xs">
+                            <i class="fa-solid fa-phone mr-1 text-sky-600"></i>
+                            Mobile Number
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="travelMobile"
+                            placeholder="10-digit number"
+                            pattern="[0-9]{10}"
+                            maxlength="10"
+                            inputmode="numeric"
+                            required
+                            class="w-full rounded-lg border border-gray-300 bg-gray-50 px-3 py-2.5 text-xs text-gray-800 outline-none transition placeholder:text-gray-400 focus:border-sky-500 focus:bg-white focus:ring-1 focus:ring-sky-100 sm:py-3 sm:text-sm"
+                        >
+                    </div>
+
+
+                    <!-- EMAIL -->
+                    <div class="min-w-0">
+                        <label for="travelEmail" class="mb-1 block text-[10px] font-semibold text-gray-700 sm:text-xs">
+                            <i class="fa-regular fa-envelope mr-1 text-sky-600"></i>
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="travelEmail"
+                            placeholder="Enter your email"
+                            required
+                            class="w-full rounded-lg border border-gray-300 bg-gray-50 px-3 py-2.5 text-xs text-gray-800 outline-none transition placeholder:text-gray-400 focus:border-sky-500 focus:bg-white focus:ring-1 focus:ring-sky-100 sm:py-3 sm:text-sm"
+                        >
+                    </div>
+
+
+                    <!-- TRAVEL DATE -->
+                    <div class="min-w-0">
+                        <label for="travelDate" class="mb-1 block text-[10px] font-semibold text-gray-700 sm:text-xs">
+                            <i class="fa-regular fa-calendar-days mr-1 text-sky-600"></i>
+                            Travel Date
+                        </label>
+
+                        <input
+                            type="date"
+                            id="travelDate"
+                            required
+                            class="w-full rounded-lg border border-gray-300 bg-gray-50 px-2 py-2.5 text-xs text-gray-800 outline-none transition focus:border-sky-500 focus:bg-white focus:ring-1 focus:ring-sky-100 sm:px-3 sm:py-3 sm:text-sm"
+                        >
+                    </div>
+
+
+                    <!-- SUBMIT -->
+                    <div class="col-span-2 sm:col-span-4 lg:col-span-1">
+
+                        <button
+                            type="submit"
+                            class="flex w-full items-center justify-center gap-1 rounded-lg bg-green-600 px-2 py-2.5 text-xs font-bold text-white shadow-lg shadow-green-600/20 transition-all duration-300 hover:-translate-y-1 hover:bg-green-700 sm:py-3 sm:text-sm cursor-pointer"
+                        >
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            Submit Enquiry
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
+
+                    </div>
+
+                </form>
+
+
+                <!-- PRIVACY TEXT -->
+                <p class="mt-3 flex items-center justify-center gap-2 text-[9px] text-gray-500 sm:text-xs">
+                    <i class="fa-solid fa-lock text-green-600"></i>
+                    Your details are safe with us.
+                </p>
+
+            </div>
+
+        </div>
+
     </div>
 
 </section>
 
 
-<!-- hero form js  -->
+<style>
 
+/* =========================================================
+   REPEATABLE RIGHT-SIDE SEQUENTIAL ANIMATION
+========================================================= */
+
+.hero-service {
+    opacity: 0;
+    transform: translateX(100px);
+    transition:
+        opacity 0.7s ease,
+        transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: opacity, transform;
+}
+
+.hero-service.show-service {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* MOBILE */
+@media (max-width: 767px) {
+    .hero-service {
+        transform: translateX(70px);
+    }
+
+    .hero-service.show-service {
+        transform: translateX(0);
+    }
+}
+
+/* REDUCED MOTION */
+@media (prefers-reduced-motion: reduce) {
+    .hero-service,
+    .hero-service.show-service {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
+</style>
 
 <script>
-document.getElementById("travelEnquiryForm").addEventListener("submit", function (e) {
-    e.preventDefault();
 
-    const name = document.getElementById("travelName").value.trim();
-    const email = document.getElementById("travelEmail").value.trim();
-    const mobile = document.getElementById("travelMobile").value.trim();
-    const date = document.getElementById("travelDate").value;
+/* =========================================================
+   SEQUENTIAL HERO ANIMATION + WHATSAPP FORM
+========================================================= */
 
-    const message =
-`Hello MyTravelSwitch!
+document.addEventListener("DOMContentLoaded", function () {
 
-I want to enquire about a trip.
+    /* =====================================================
+       REPEATABLE ONE-BY-ONE SERVICE ANIMATION
+    ====================================================== */
+
+    const hero = document.getElementById("travel-hero");
+
+    const services = hero
+        ? hero.querySelectorAll(".hero-service")
+        : [];
+
+    let animationTimers = [];
+
+    function resetServices() {
+
+        // Clear pending animations
+        animationTimers.forEach(timer => {
+            clearTimeout(timer);
+        });
+
+        animationTimers = [];
+
+        // Hide all services
+        services.forEach(service => {
+            service.classList.remove("show-service");
+        });
+    }
+
+    function playServicesAnimation() {
+
+        // Reset before starting again
+        resetServices();
+
+        // Show services one by one
+        services.forEach((service, index) => {
+
+            const timer = setTimeout(() => {
+
+                service.classList.add("show-service");
+
+            }, index * 350);
+
+            animationTimers.push(timer);
+
+        });
+    }
+
+    if (hero && services.length) {
+
+        const observer = new IntersectionObserver(
+            (entries) => {
+
+                entries.forEach(entry => {
+
+                    if (entry.isIntersecting) {
+
+                        playServicesAnimation();
+
+                    } else {
+
+                        resetServices();
+
+                    }
+
+                });
+
+            },
+            {
+                threshold: 0.15
+            }
+        );
+
+        observer.observe(hero);
+    }
+
+
+    /* =====================================================
+       WHATSAPP FORM SUBMISSION
+    ====================================================== */
+
+    const form = document.getElementById("travelEnquiryForm");
+
+    if (form) {
+
+        form.addEventListener("submit", function (e) {
+
+            e.preventDefault();
+
+            const name = document.getElementById("travelName").value.trim();
+            const mobile = document.getElementById("travelMobile").value.trim();
+            const email = document.getElementById("travelEmail").value.trim();
+            const date = document.getElementById("travelDate").value;
+
+            const message =
+                `Hello MyTravelSwitch,
+
+I want to enquire about your travel services.
 
 Name: ${name}
-Email: ${email}
 Mobile: ${mobile}
+Email: ${email}
 Travel Date: ${date}
 
-Please share the available tour packages and details.`;
+Please share the details. Thank you!`;
 
-    const whatsappNumber = "919811677746";
+            const whatsappURL =
+                `https://wa.me/919811677746?text=${encodeURIComponent(message)}`;
 
-    const whatsappURL =
-        `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+            window.open(whatsappURL, "_blank");
 
-    window.open(whatsappURL, "_blank");
+        });
+
+    }
+
 });
+
 </script>
-
-
 
 
 
@@ -1631,6 +1850,7 @@ Please share the available tour packages and details.`;
     <script src="/js/header.js" defer></script>
     <script src="/js/floting-whatsapp.js"></script>
     <script src="/js/footer.js" defer></script>
+    <script src="/js/reveal-up.js"></script>
 
 
 <script>
