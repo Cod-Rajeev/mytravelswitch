@@ -88,21 +88,56 @@
 
             <!-- DESKTOP NAVIGATION -->
             <nav
-                class="hidden items-center gap-1 lg:flex bg-white/10 backdrop-blur-lg p-2 rounded-2xl text-amber-400"
+                class="hidden items-center gap-1 lg:flex bg-white/10 backdrop-blur-lg p-2 px-4 rounded-2xl text-amber-400 gap-x-8"
                 aria-label="Main navigation"
             >
-                <a href="/" class="relative flex  items-center tracking-wider  transition-colors hover:text-blue-400 hover:bg-white py-2 px-4 rounded-md">
+                <a href="/" class="relative flex flex-col items-center tracking-wider  transition-colors hover:text-blue-400 hover:bg-white p-1 rounded-md">
+                    <span
+                        class="inline-block h-[44px] w-[66px] shrink-0"
+                        style="
+                            background-image: url('/images/header.png');
+                            background-size: 380px 100px;
+                            background-position: 3px -23px;
+                            background-repeat: no-repeat;
+                        "
+                    ></span>
                     Home
                 </a>
 
-                  <a href="/flights.html" class="relative flex  items-center tracking-wider  transition-colors hover:text-blue-400 hover:bg-white py-2 px-4 rounded-md ">
-                    Flights
+
+                <!-- icon header  -->
+                 <a href="/flights.html" class="relative p-1  items-center tracking-wider  transition-colors hover:text-blue-400 hover:bg-white rounded-md flex flex-col">
+                        <span
+                            class="inline-block h-[44px] w-[66px] shrink-0"
+                            style="
+                                background-image: url('/images/header.png');
+                                background-size: 433px 100px;
+                                background-position: -132px -18px;
+                                background-repeat: no-repeat;
+                            "
+                        ></span>
+                    <span>Flights</span>
                 </a>
+
+                  <!-- <a href="/flights.html" class="relative flex  items-center tracking-wider  transition-colors hover:text-blue-400 hover:bg-white py-2 px-4 rounded-md ">
+                    Flights
+                </a> -->
 
                 
 
-                <a href="/hotels.html" class="relative flex  items-center tracking-wider  transition-colors hover:text-blue-400 hover:bg-white py-2 px-4 rounded-md ">
-                    Hotels
+                <!-- HOTELS -->
+                <a href="/hotels.html"
+                    class="relative flex flex-col items-center tracking-wider transition-colors hover:text-blue-400 hover:bg-white p-1 rounded-md">
+                    <span
+                        class="inline-block h-[44px] w-[66px] shrink-0"
+                        style="
+                            background-image: url('/images/header.png');
+                            background-size: 510px 120px;
+                            background-position: -235px -32px;
+                            background-repeat: no-repeat;
+                        "
+                    ></span>
+                    <span>Hotels</span>
                 </a>
 
                 <!-- DESKTOP Tours  -->
@@ -110,13 +145,26 @@
                     <button
                         id="desktopToursButton"
                         type="button"
-                        class="flex  items-center gap-3 tracking-wider transition-colors hover:text-blue-400 hover:bg-blue-600/10 p-2 px-5 rounded-md cursor-pointer"
+                        class="flex flex-col items-center gap-0 tracking-wider transition-colors hover:text-blue-400 hover:bg-blue-600/10 rounded-md p-1 cursor-pointer"
                         aria-controls="desktopToursMenu"
                         aria-expanded="false"
                     >
-                        Tours Packages
 
-                        <span class="services-chevron h-2 w-2 rotate-45 border-b border-r border-current transition-transform duration-300" aria-hidden="true"></span>
+                     <span
+                        class="inline-block h-[44px] w-[66px] shrink-0"
+                        style="
+                            background-image: url('/images/header.png');
+                            background-size: 450px 120px;
+                            background-position: -264px -34px;
+                            background-repeat: no-repeat;
+                        "
+                    ></span>
+                         <!-- TEXT + CHEVRON SAME LINE -->
+                    <span class="flex items-center gap-2">
+                        Tours Packages
+                        <span class="services-chevron h-2 w-2 rotate-45 border-b border-r border-current transition-transform duration-300"
+                            aria-hidden="true"></span>
+                    </span>
                     </button>
 
                     <!-- =================================================
@@ -191,14 +239,32 @@
                 </div>
 
 
-                  <a href="/visa.html" class="relative flex  items-center tracking-wider  transition-colors hover:text-blue-400 hover:bg-white py-2 px-4 rounded-md ">
+                  <a href="/visa.html" class="relative flex flex-col items-center tracking-wider  transition-colors hover:text-blue-400 hover:bg-white p-1 rounded-md ">
+                    <span
+                        class="inline-block h-[44px] w-[66px] shrink-0"
+                        style="
+                            background-image: url('/images/header.png');
+                            background-size: 450px 120px;
+                            background-position: -320px -33px;
+                            background-repeat: no-repeat;
+                        "
+                    ></span>
                     Visa
                 </a>
 
                 
               
 
-                <a href="/about-us.html" class="relative flex  items-center tracking-wider  transition-colors hover:text-blue-400 hover:bg-white py-2 px-4 rounded-md ">
+                <a href="/about-us.html" class="relative flex flex-col items-center tracking-wider  transition-colors hover:text-blue-400 p-1 hover:bg-white rounded-md ">
+                    <span
+                        class="inline-block h-[44px] w-[66px] shrink-0"
+                        style="
+                            background-image: url('/images/header1.png');
+                            background-size: 450px 120px;
+                            background-position: -383px -33px;
+                            background-repeat: no-repeat;
+                        "
+                    ></span>
                     About Us
                 </a>
             </nav>
@@ -215,9 +281,10 @@
                     class="group absolute left-3/5 inline-flex min-h-4 -translate-x-1/2 items-center justify-center gap-2 overflow-hidden rounded-md border bg-white/30 backdrop-blur-2xl hover:text-gray-400  px-2 md:px-4 py-1 md:py-2 shadow-md shadow-green-900/20 transition-all duration-300  hover:shadow-lg hover:shadow-green-900/30 focus-visible:outline-2 focus-visible:outline-offset-4 sm:min-h-10 lg:static lg:translate-x-0 text-xs md:text-base"
                 >
                     <!-- <i class="fa-brands fa-whatsapp text-xl md:text-2xl" aria-hidden="true"></i> -->
-                    <i class="fa-solid fa-phone-volume text-xl"></i>
+                    <i class="fa-solid fa-phone-volume text-base"></i>
 
-                    <span class="whitespace-nowrap">+91 9811677746 </span>
+                    <span class="whitespace-nowrap hidden md:block">+91 9811677746 </span>
+                    <span class="whitespace-nowrap block md:hidden">9811677746 </span>
                 </a>
 
                 <!-- MOBILE HAMBURGER -->
