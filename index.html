@@ -18,6 +18,23 @@
      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.1.0/css/all.min.css">
 
     <link rel="stylesheet" href="/css/style.css">
+
+
+    <!-- Preload Common Header -->
+<link
+    rel="preload"
+    href="/header.html"
+    as="fetch"
+    crossorigin="anonymous"
+>
+
+<!-- Preload Header Logo -->
+<link
+    rel="preload"
+    href="/images/logo.png"
+    as="image"
+    fetchpriority="high"
+>
 </head>
 <body>
 
@@ -40,6 +57,9 @@
         src="/images/hero4.png"
         alt="My Travel Switch"
         class="absolute inset-0 h-full min-h-[520px] w-full object-cover "
+        fetchpriority="high"
+        loading="eager"
+        decoding="async"
     >
 
     <!-- DARK OVERLAY -->
