@@ -45,90 +45,188 @@
 
 
 
-
 <!-- =========================================================
-     MYTRAVELSWITCH PREMIUM HERO SECTION
+     MYTRAVELSWITCH PREMIUM DYNAMIC HERO
 ========================================================= -->
 
 <section id="travel-hero" class="relative isolate w-full overflow-hidden bg-black">
 
-    <!-- HERO IMAGE -->
-    <img
-        src="/images/hero4.png"
-        alt="My Travel Switch"
-        class="absolute inset-0 h-full min-h-[520px] w-full object-cover "
-        fetchpriority="high"
-        loading="eager"
-        decoding="async"
-    >
+    <!-- BACKGROUND IMAGES -->
+    <div class="absolute inset-0 overflow-hidden">
 
-    <!-- DARK OVERLAY -->
-    <div class="absolute inset-0 bg-gradient-to-r from-black/60 via-black/55 to-black/55"></div>
-
-
-    <!-- =====================================================
-         MAIN HERO CONTENT
-    ====================================================== -->
-
-    <div class="relative z-10 mx-auto grid min-h-0 w-full grid-cols-1 items-center gap-4 pb-5 pt-4 md:pt-9 md:grid-cols-[1fr_260px] md:gap-5 lg:grid-cols-[1fr_300px] px-4 sm:px-8 md:px-10 lg:px-14 xl:px-20">
-
-       
-<!-- LEFT CONTENT -->
-<div class="order-1 w-full text-center text-white sm:w-[55%] sm:text-left md:w-[75%]">
-
-    <h1 class="italic-semibold mx-auto w-fit rounded-md bg-white p-1 px-2 text-[7px] text-blue-600 reveal-up-slow sm:mx-0 md:text-sm">
-        Travel made simple, memories made priceless...
-    </h1>
-
-    <h1 class="mt-2 text-[13px] leading-tight playfair-bold reveal-up-slow sm:text-xl md:mt-0 md:text-2xl lg:text-4xl xl:text-5xl">
-        Welcome To
-        <span class="md:block text-amber-500">
-            My Travel Switch
-        </span>
-    </h1>
-
-    <p class="mx-auto mt-2 max-w-2xl text-justify text-[7px] leading-[1.5] poppins-medium text-gray-200 reveal-up-slow sm:mx-0 sm:text-left sm:text-[10px] md:mt-3 md:text-xs md:leading-5 lg:mt-4 lg:text-[13px] lg:leading-6 xl:text-sm">
-        Discover the world with MyTravelSwitch! From exciting tour packages and unforgettable holidays to comfortable hotel bookings and complete travel solutions, we make every journey easy, enjoyable, and memorable. Your perfect getaway starts here!
-    </p>
-
-    <!-- BUTTONS -->
-    <div class="mt-3 flex flex-row items-center justify-center gap-2 sm:mt-4 sm:justify-start sm:gap-3 md:mt-7 md:gap-4 lg:gap-6 xl:gap-8">
-
-        <!-- CALL BUTTON -->
-        <a
-            href="tel:+919811677746"
-            class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-2 py-1.5 text-[8px] poppins-bold text-white outline outline-1 outline-white transition-all duration-300 hover:scale-105 reveal-up-slow sm:py-2 sm:text-[10px] md:px-6 md:py-3 md:text-xs lg:text-sm xl:text-base"
+        <img
+            id="heroBgA"
+            src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=2000&q=85"
+            alt="Dubai"
+            class="hero-bg-image active absolute inset-0 h-full min-h-[520px] w-full object-cover"
+            fetchpriority="high"
+            loading="eager"
+            decoding="async"
         >
-            <i class="fa-solid fa-phone text-[8px] sm:text-base"></i>
-            +91 9811677746
-        </a>
 
-        <!-- WHATSAPP BUTTON -->
-        <a
-            href="https://wa.me/919811677746?text=Hello%20MyTravelSwitch%2C%20I%20am%20interested%20in%20your%20travel%20services.%20I%20would%20like%20to%20know%20more%20about%20tour%20packages%2C%20hotel%20bookings%2C%20holiday%20destinations%2C%20and%20travel%20deals.%20Please%20share%20the%20details."
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="WhatsApp Enquiry"
-            class="inline-flex items-center justify-center gap-1 whitespace-nowrap rounded-md bg-green-600 px-2 py-1.5 text-[8px] playfair-bold text-white shadow-md shadow-green-500/30 transition-all duration-300 hover:bg-green-700 hover:shadow-lg hover:shadow-green-500/40 reveal-up-slow sm:py-2 sm:text-[10px] md:px-5 md:py-3 md:text-xs lg:text-sm xl:text-base"
+        <img
+            id="heroBgB"
+            src=""
+            alt=""
+            class="hero-bg-image absolute inset-0 h-full min-h-[520px] w-full object-cover"
+            loading="eager"
+            decoding="async"
         >
-            <i class="fa-brands fa-whatsapp text-[11px] sm:text-lg md:text-2xl"></i>
-            <span>WhatsApp</span>
-            <i class="fa-solid fa-arrow-up-right-from-square text-[8px] sm:text-xs"></i>
-        </a>
 
     </div>
 
-</div>
+    <!-- DARK OVERLAY -->
+    <div class="absolute inset-0 bg-gradient-to-r from-black/65 via-black/55 to-black/55"></div>
+
+
+    <!-- MAIN CONTENT -->
+    <div class="relative z-10 mx-auto grid min-h-0 w-full grid-cols-1 items-center gap-4 pb-0 pt-4 md:pt-9 md:grid-cols-[1fr_260px] md:gap-5 lg:grid-cols-[1fr_300px] px-4 sm:px-8 md:px-12">
+
+
+        <!-- =================================================
+             LEFT CONTENT
+        ================================================== -->
+
+        <div class="order-1 w-full text-center text-white sm:w-[55%] sm:text-left md:w-[75%] mt-4">
+
+            <!-- TAGLINE -->
+            <h2
+                id="heroTagline"
+                class="italic-semibold mx-auto w-fit rounded-md bg-white p-1 px-2 text-[7px] text-blue-600  sm:mx-0 md:text-sm"
+            >
+                Experience Luxury Beyond Imagination...
+            </h2>
+
+
+            <!-- DYNAMIC HEADING -->
+            <div id="heroTextContent" class="hero-text-content">
+
+                <h1 class="mt-2 text-[13px] leading-tight playfair-bold  sm:text-xl md:mt-0 md:text-2xl lg:text-4xl xl:text-5xl">
+
+                    <span id="heroHeadingPrefix" class="block">
+                        Discover the Magic of
+                    </span>
+
+                    <span
+                        id="heroDestination"
+                        class="md:block text-amber-500"
+                    >
+                        Dubai, UAE
+                    </span>
+
+                </h1>
+
+
+                <!-- DESCRIPTION -->
+                <p
+                    id="heroDescription"
+                    class="mx-auto mt-2 max-w-2xl text-justify text-[7px] leading-[1.5] poppins-medium text-gray-200  sm:mx-0 sm:text-left sm:text-[10px] md:mt-3 md:text-xs md:leading-5 lg:mt-4 lg:text-[13px] lg:leading-6 xl:text-sm"
+                >
+                    Discover the magic of Dubai, from the iconic Burj Khalifa and stunning skyline to luxury shopping, desert safaris and beautiful beaches. Plan your unforgettable Dubai holiday with MyTravelSwitch!
+                </p>
+
+            </div>
+
+
+            <!-- CALL & WHATSAPP BUTTONS -->
+            <div class="mt-3 flex flex-row items-center justify-center gap-2 sm:mt-4 sm:justify-start sm:gap-3 md:mt-7 md:gap-4 lg:gap-6 xl:gap-8">
+
+                <!-- CALL -->
+                <a
+                    href="tel:+919811677746"
+                    class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-2 py-1.5 text-[8px] poppins-bold text-white outline outline-1 outline-white transition-all duration-300 hover:scale-105  sm:py-2 sm:text-[10px] md:px-6 md:py-3 md:text-xs lg:text-sm xl:text-base"
+                >
+                    <i class="fa-solid fa-phone text-[8px] sm:text-base"></i>
+                    +91 9811677746
+                </a>
+
+
+                <!-- WHATSAPP -->
+                <a
+                    href="https://wa.me/919811677746?text=Hello%20MyTravelSwitch%2C%20I%20am%20interested%20in%20your%20travel%20services.%20Please%20share%20the%20details."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="WhatsApp Enquiry"
+                    class="inline-flex items-center justify-center gap-1 whitespace-nowrap rounded-md bg-green-600 px-2 py-1.5 text-[8px] playfair-bold text-white shadow-md shadow-green-500/30 transition-all duration-300 hover:bg-green-700 hover:shadow-lg hover:shadow-green-500/40  sm:py-2 sm:text-[10px] md:px-5 md:py-3 md:text-xs lg:text-sm xl:text-base"
+                >
+                    <i class="fa-brands fa-whatsapp text-[11px] sm:text-lg md:text-2xl"></i>
+                    <span>WhatsApp</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-[8px] sm:text-xs"></i>
+                </a>
+
+            </div>
+
+
+            <!-- SLIDER CONTROLS -->
+            <div class="mt-4 flex items-center justify-center gap-3 sm:justify-start md:mt-6">
+
+                <!-- PREVIOUS -->
+                <button
+                    type="button"
+                    id="heroPrev"
+                    aria-label="Previous destination"
+                    class="flex h-7 w-7 items-center justify-center rounded-full border border-white/50 bg-white/10 text-white backdrop-blur-md transition hover:bg-white hover:text-slate-900 sm:h-9 sm:w-9 cursor-pointer"
+                >
+                    <i class="fa-solid fa-chevron-left text-[9px] sm:text-xs"></i>
+                </button>
+
+
+                <!-- DOTS -->
+                <div
+                    id="heroDots"
+                    class="flex items-center gap-1.5"
+                    aria-label="Select destination"
+                ></div>
+
+
+                <!-- NEXT -->
+                <button
+                    type="button"
+                    id="heroNext"
+                    aria-label="Next destination"
+                    class="flex h-7 w-7 items-center justify-center rounded-full border border-white/50 bg-white/10 text-white backdrop-blur-md transition hover:bg-white hover:text-slate-900 sm:h-9 sm:w-9 cursor-pointer"
+                >
+                    <i class="fa-solid fa-chevron-right text-[9px] sm:text-xs"></i>
+                </button>
+
+
+                <!-- PLAY PAUSE -->
+                <button
+                    type="button"
+                    id="heroToggle"
+                    aria-label="Pause slider"
+                    class="flex h-7 w-7 items-center justify-center rounded-full border border-white/50 bg-white/10 text-white backdrop-blur-md transition hover:bg-white hover:text-slate-900 sm:h-9 sm:w-9 cursor-pointer"
+                >
+                    <i id="heroToggleIcon" class="fa-solid fa-pause text-[9px] sm:text-xs"></i>
+                </button>
+
+            </div>
+
+
+            <!-- COUNTER -->
+            <p class="mt-2 text-[8px] tracking-widest text-white/70 sm:text-[10px]">
+
+                <span id="heroCurrentNumber">01</span>
+
+                <span class="mx-1 text-amber-400">/</span>
+
+                <span id="heroTotalNumber">08</span>
+
+                <span class="ml-2 uppercase">Explore The World</span>
+
+            </p>
+
+        </div>
 
 
 
         <!-- =================================================
-             RIGHT SIDE: TRAVEL SERVICES
+             RIGHT SIDE SERVICES
         ================================================== -->
-
+<!-- 
         <div class="order-2 flex w-full flex-col justify-center gap-2 md:items-end">
 
-            <!-- SERVICE 1 -->
+
             <div class="hero-service flex w-full items-center gap-3 rounded-xl border border-sky-400/30 bg-sky-950/55 px-3 py-1.5 shadow-lg backdrop-blur-md transition-all duration-300 hover:translate-x-[-6px] hover:border-sky-400 hover:bg-sky-900/70 md:max-w-[270px]">
 
                 <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-sky-500/20 text-sky-400 sm:h-12 sm:w-12">
@@ -144,7 +242,6 @@
             </div>
 
 
-            <!-- SERVICE 2 -->
             <div class="hero-service flex w-full items-center gap-3 rounded-xl border border-amber-400/30 bg-amber-950/55 px-3 py-1.5 shadow-lg backdrop-blur-md transition-all duration-300 hover:translate-x-[-6px] hover:border-amber-400 hover:bg-amber-900/70 md:max-w-[270px]">
 
                 <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-amber-500/20 text-amber-400 sm:h-12 sm:w-12">
@@ -160,7 +257,6 @@
             </div>
 
 
-            <!-- SERVICE 3 -->
             <div class="hero-service flex w-full items-center gap-3 rounded-xl border border-cyan-400/30 bg-cyan-950/55 px-3 py-1.5 shadow-lg backdrop-blur-md transition-all duration-300 hover:translate-x-[-6px] hover:border-cyan-400 hover:bg-cyan-900/70 md:max-w-[270px]">
 
                 <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-cyan-500/20 text-cyan-400 sm:h-12 sm:w-12">
@@ -176,7 +272,6 @@
             </div>
 
 
-            <!-- SERVICE 4 -->
             <div class="hero-service flex w-full items-center gap-3 rounded-xl border border-violet-400/30 bg-violet-950/55 px-3 py-1.5 shadow-lg backdrop-blur-md transition-all duration-300 hover:translate-x-[-6px] hover:border-violet-400 hover:bg-violet-900/70 md:max-w-[270px]">
 
                 <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-violet-500/20 text-violet-400 sm:h-12 sm:w-12">
@@ -192,23 +287,6 @@
             </div>
 
 
-            <!-- SERVICE 5 -->
-            <!-- <div class="hero-service flex w-full items-center gap-3 rounded-xl border border-emerald-400/30 bg-emerald-950/55 px-3 py-2.5 shadow-lg backdrop-blur-md transition-all duration-300 hover:translate-x-[-6px] hover:border-emerald-400 hover:bg-emerald-900/70 sm:py-3 md:max-w-[270px]">
-
-                <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-emerald-500/20 text-emerald-400 sm:h-12 sm:w-12">
-                    <i class="fa-solid fa-umbrella-beach text-xl sm:text-2xl"></i>
-                </div>
-
-                <div>
-                    <h3 class="text-xs font-bold text-white sm:text-sm">Holiday Packages</h3>
-                    <p class="mt-0.5 text-[9px] text-emerald-200 sm:text-[11px]">Make memories worldwide</p>
-                </div>
-
-                <i class="fa-solid fa-arrow-right ml-auto text-xs text-emerald-400"></i>
-            </div> -->
-
-
-            <!-- SERVICE 6 -->
             <div class="hero-service flex w-full items-center gap-3 rounded-xl border border-rose-400/30 bg-rose-950/55 px-3 py-1.5 shadow-lg backdrop-blur-md transition-all duration-300 hover:translate-x-[-6px] hover:border-rose-400 hover:bg-rose-900/70 md:max-w-[270px]">
 
                 <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-rose-500/20 text-rose-400 sm:h-12 sm:w-12">
@@ -224,18 +302,19 @@
             </div>
 
         </div>
+ -->
 
 
         <!-- =================================================
-             BOTTOM: WHITE ENQUIRY FORM
+             BOTTOM ENQUIRY FORM
         ================================================== -->
 
-        <div class="order-3 col-span-1 w-full md:col-span-2">
+        <div class="order-3 col-span-1 w-full md:col-span-2 mt-10">
 
-            <div class="rounded-t-xl border border-blue-500 bg-white px-5 py-2">
+            <div class="rounded-xl border border-blue-500 bg-white mb-1 px-5 py-3">
 
                 <!-- FORM HEADING -->
-                <div class="mb-2 flex items-center gap-2">
+                <!-- <div class="mb-2 flex items-center gap-2">
 
                     <i class="fa-solid fa-plane-departure text-lg text-sky-600 sm:text-xl"></i>
 
@@ -247,7 +326,7 @@
                         — Share your details and we'll get in touch.
                     </span>
 
-                </div>
+                </div> -->
 
 
                 <!-- FORM -->
@@ -255,6 +334,7 @@
 
                     <!-- NAME -->
                     <div class="min-w-0">
+
                         <label for="travelName" class="mb-1 block text-[10px] font-semibold text-gray-700 sm:text-xs">
                             <i class="fa-regular fa-user mr-1 text-sky-600"></i>
                             Full Name
@@ -267,11 +347,13 @@
                             required
                             class="w-full rounded-lg border border-gray-300 bg-gray-50 px-3 py-2.5 text-xs text-gray-800 outline-none transition placeholder:text-gray-400 focus:border-sky-500 focus:bg-white focus:ring-1 focus:ring-sky-100 sm:py-3 sm:text-sm"
                         >
+
                     </div>
 
 
                     <!-- MOBILE -->
                     <div class="min-w-0">
+
                         <label for="travelMobile" class="mb-1 block text-[10px] font-semibold text-gray-700 sm:text-xs">
                             <i class="fa-solid fa-phone mr-1 text-sky-600"></i>
                             Mobile Number
@@ -287,11 +369,13 @@
                             required
                             class="w-full rounded-lg border border-gray-300 bg-gray-50 px-3 py-2.5 text-xs text-gray-800 outline-none transition placeholder:text-gray-400 focus:border-sky-500 focus:bg-white focus:ring-1 focus:ring-sky-100 sm:py-3 sm:text-sm"
                         >
+
                     </div>
 
 
                     <!-- EMAIL -->
                     <div class="min-w-0">
+
                         <label for="travelEmail" class="mb-1 block text-[10px] font-semibold text-gray-700 sm:text-xs">
                             <i class="fa-regular fa-envelope mr-1 text-sky-600"></i>
                             Email Address
@@ -304,11 +388,13 @@
                             required
                             class="w-full rounded-lg border border-gray-300 bg-gray-50 px-3 py-2.5 text-xs text-gray-800 outline-none transition placeholder:text-gray-400 focus:border-sky-500 focus:bg-white focus:ring-1 focus:ring-sky-100 sm:py-3 sm:text-sm"
                         >
+
                     </div>
 
 
                     <!-- TRAVEL DATE -->
                     <div class="min-w-0">
+
                         <label for="travelDate" class="mb-1 block text-[10px] font-semibold text-gray-700 sm:text-xs">
                             <i class="fa-regular fa-calendar-days mr-1 text-sky-600"></i>
                             Travel Date
@@ -320,6 +406,7 @@
                             required
                             class="w-full rounded-lg border border-gray-300 bg-gray-50 px-2 py-2.5 text-xs text-gray-800 outline-none transition focus:border-sky-500 focus:bg-white focus:ring-1 focus:ring-sky-100 sm:px-3 sm:py-3 sm:text-sm"
                         >
+
                     </div>
 
 
@@ -340,11 +427,11 @@
                 </form>
 
 
-                <!-- PRIVACY TEXT -->
-                <p class="mt-3 flex items-center justify-center gap-2 text-[9px] text-gray-500 sm:text-xs">
+                <!-- PRIVACY -->
+                <!-- <p class="mt-3 flex items-center justify-center gap-2 text-[9px] text-gray-500 sm:text-xs">
                     <i class="fa-solid fa-lock text-green-600"></i>
                     Your details are safe with us.
-                </p>
+                </p> -->
 
             </div>
 
@@ -353,6 +440,606 @@
     </div>
 
 </section>
+
+
+
+<!-- =========================================================
+     HERO SLIDER CSS
+========================================================= -->
+
+<style>
+
+    /* BACKGROUND IMAGE */
+
+    .hero-bg-image {
+        opacity: 0;
+        transform: scale(1);
+        transition: opacity 1.4s ease-in-out;
+        will-change: opacity, transform;
+    }
+
+    .hero-bg-image.active {
+        opacity: 1;
+        animation: heroKenBurns 6.5s ease-in-out forwards;
+    }
+
+    @keyframes heroKenBurns {
+
+        0% {
+            transform: scale(1);
+        }
+
+        100% {
+            transform: scale(1.13);
+        }
+
+    }
+
+
+    /* HEADING AND DESCRIPTION */
+
+    .hero-text-content {
+        opacity: 1;
+        transform: translateY(0);
+        transition:
+            opacity 0.4s ease,
+            transform 0.4s ease;
+    }
+
+    .hero-text-content.changing {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+
+    /* SLIDER DOTS */
+
+    .hero-dot {
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: rgba(255,255,255,0.5);
+        transition: all 0.35s ease;
+        cursor: pointer;
+    }
+
+    .hero-dot.active {
+        width: 22px;
+        border-radius: 20px;
+        background: #f59e0b;
+    }
+
+
+    /* ACCESSIBILITY */
+
+    @media (prefers-reduced-motion: reduce) {
+
+        .hero-bg-image,
+        .hero-text-content,
+        .hero-dot {
+            animation: none !important;
+            transition: none !important;
+        }
+
+    }
+
+</style>
+
+
+
+<!-- =========================================================
+     HERO SLIDER JAVASCRIPT
+========================================================= -->
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    /* =====================================================
+       DESTINATION DATA
+       YAHAN HEADING, IMAGE AUR DESCRIPTION EDIT KARO
+    ===================================================== */
+
+    const destinations = [
+
+        {
+            heading: "Discover the Magic of",
+
+            name: "Dubai, UAE",
+
+            tagline: "Experience Luxury Beyond Imagination...",
+
+            description:
+                "Discover the magic of Dubai, from the iconic Burj Khalifa and stunning skyline to luxury shopping, desert safaris and beautiful beaches. Plan your unforgettable Dubai holiday with MyTravelSwitch!",
+
+            image:
+                "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=2000&q=85"
+
+        },
+
+       
+        {
+            heading: "Explore the Beauty of",
+
+            name: "Switzerland",
+
+            tagline: "Where Nature Meets Pure Paradise...",
+
+            description:
+                "Explore the breathtaking beauty of Switzerland with snow-covered mountains, crystal-clear lakes, scenic train journeys and charming villages. Experience the perfect European getaway with MyTravelSwitch!",
+
+            image:
+                "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=2000&q=85"
+
+        },
+
+
+        {
+            heading: "Experience the Romance of",
+
+            name: "Paris, France",
+
+            tagline: "Fall In Love With The City Of Lights...",
+
+            description:
+                "Experience romantic Paris with the magnificent Eiffel Tower, beautiful streets, world-famous attractions, delightful cafes and unforgettable European experiences. Make your Paris dream holiday come true!",
+
+            image:
+                "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=2000&q=85"
+
+        },
+
+
+        {
+            heading: "Escape to Paradise in",
+
+            name: "Maldives",
+
+            tagline: "Your Own Tropical Paradise Awaits...",
+
+            description:
+                "Enjoy the beauty of the Maldives with turquoise waters, white sandy beaches, luxurious overwater villas and breathtaking ocean views. Perfect for honeymooners and relaxing tropical holidays!",
+
+            image:
+                "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=2000&q=85"
+
+        },
+
+
+        {
+            heading: "Discover Amazing",
+
+            name: "Singapore",
+
+            tagline: "A World Of Modern Wonders...",
+
+            description:
+                "Explore Singapore's iconic Marina Bay Sands, Gardens by the Bay, vibrant attractions, shopping destinations and exciting family experiences. Enjoy a memorable international holiday with MyTravelSwitch!",
+
+            image:
+                "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=2000&q=85"
+
+        },
+
+
+        {
+            heading: "Unwind in Beautiful",
+
+            name: "Bali, Indonesia",
+
+            tagline: "Find Your Paradise In The Heart Of Nature...",
+
+            description:
+                "Discover Bali's beautiful beaches, lush green rice terraces, stunning waterfalls, peaceful temples and luxurious resorts. Experience the perfect combination of adventure, relaxation and romance!",
+
+            image:
+                "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=2000&q=85"
+
+        },
+
+
+        {
+            heading: "Explore Iconic",
+
+            name: "London, UK",
+
+            tagline: "History, Culture And Timeless Beauty...",
+
+            description:
+                "Experience London with iconic landmarks, historic architecture, beautiful parks, exciting shopping streets and world-famous attractions. Discover an unforgettable British holiday with MyTravelSwitch!",
+
+            image:
+                "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=2000&q=85"
+
+        },
+
+
+        {
+            heading: "Experience the Wonders of",
+
+            name: "Thailand",
+
+            tagline: "Adventure, Beaches And Endless Memories...",
+
+            description:
+                "Explore Thailand's tropical islands, beautiful beaches, vibrant Bangkok, cultural attractions and exciting local experiences. Plan your perfect Thailand holiday with MyTravelSwitch!",
+
+            image:
+                "https://images.unsplash.com/photo-1508009603885-50cf7c579365?auto=format&fit=crop&w=2000&q=85"
+
+        }
+
+    ];
+
+
+    /* =====================================================
+       SLIDER SETTINGS
+    ===================================================== */
+
+    const AUTO_SLIDE_DELAY = 6000;
+
+    let currentIndex = 0;
+
+    let activeLayer = "A";
+
+    let sliderInterval = null;
+
+    let isPaused = false;
+
+    let isChanging = false;
+
+    let contentTimer = null;
+
+
+    /* =====================================================
+       ELEMENTS
+    ===================================================== */
+
+    const bgA = document.getElementById("heroBgA");
+
+    const bgB = document.getElementById("heroBgB");
+
+    const heroTagline = document.getElementById("heroTagline");
+
+    const heroHeadingPrefix = document.getElementById("heroHeadingPrefix");
+
+    const heroDestination = document.getElementById("heroDestination");
+
+    const heroDescription = document.getElementById("heroDescription");
+
+    const heroTextContent = document.getElementById("heroTextContent");
+
+    const heroDots = document.getElementById("heroDots");
+
+    const heroPrev = document.getElementById("heroPrev");
+
+    const heroNext = document.getElementById("heroNext");
+
+    const heroToggle = document.getElementById("heroToggle");
+
+    const heroToggleIcon = document.getElementById("heroToggleIcon");
+
+    const heroCurrentNumber = document.getElementById("heroCurrentNumber");
+
+    const heroTotalNumber = document.getElementById("heroTotalNumber");
+
+
+    /* =====================================================
+       INITIAL CONTENT
+    ===================================================== */
+
+    heroTotalNumber.textContent =
+        String(destinations.length).padStart(2, "0");
+
+    function updateContent(destination) {
+
+        heroTagline.textContent = destination.tagline;
+
+        heroHeadingPrefix.textContent = destination.heading;
+
+        heroDestination.textContent = destination.name;
+
+        heroDescription.textContent = destination.description;
+
+    }
+
+    updateContent(destinations[0]);
+
+
+    /* =====================================================
+       CREATE DOTS
+    ===================================================== */
+
+    destinations.forEach(function (destination, index) {
+
+        const dot = document.createElement("button");
+
+        dot.type = "button";
+
+        dot.className = "hero-dot";
+
+        dot.setAttribute(
+            "aria-label",
+            "Show " + destination.name
+        );
+
+        dot.addEventListener("click", function () {
+
+            showDestination(index);
+
+            restartSlider();
+
+        });
+
+        heroDots.appendChild(dot);
+
+    });
+
+
+    /* =====================================================
+       UPDATE CONTROLS
+    ===================================================== */
+
+    function updateControls() {
+
+        const dots = heroDots.querySelectorAll(".hero-dot");
+
+        dots.forEach(function (dot, index) {
+
+            dot.classList.toggle(
+                "active",
+                index === currentIndex
+            );
+
+            dot.setAttribute(
+                "aria-current",
+                index === currentIndex ? "true" : "false"
+            );
+
+        });
+
+        heroCurrentNumber.textContent =
+            String(currentIndex + 1).padStart(2, "0");
+
+    }
+
+
+    /* =====================================================
+       UPDATE TEXT WITH ANIMATION
+    ===================================================== */
+
+    function updateDestinationContent(destination) {
+
+        heroTextContent.classList.add("changing");
+
+        clearTimeout(contentTimer);
+
+        contentTimer = setTimeout(function () {
+
+            updateContent(destination);
+
+            heroTextContent.classList.remove("changing");
+
+        }, 400);
+
+    }
+
+
+    /* =====================================================
+       BACKGROUND IMAGE TRANSITION
+    ===================================================== */
+
+    function updateBackground(destination) {
+
+        const nextLayer = activeLayer === "A" ? bgB : bgA;
+
+        const currentLayer = activeLayer === "A" ? bgA : bgB;
+
+        nextLayer.onload = function () {
+
+            nextLayer.classList.remove("active");
+
+            /* RESTART ZOOM */
+
+            void nextLayer.offsetWidth;
+
+            nextLayer.classList.add("active");
+
+            currentLayer.classList.remove("active");
+
+        };
+
+        nextLayer.onerror = function () {
+
+            console.warn(
+                "Hero image could not be loaded:",
+                destination.image
+            );
+
+        };
+
+        nextLayer.alt = destination.name + " travel destination";
+
+        nextLayer.src = destination.image;
+
+        activeLayer = activeLayer === "A" ? "B" : "A";
+
+    }
+
+
+    /* =====================================================
+       MAIN SLIDER FUNCTION
+    ===================================================== */
+
+    function showDestination(index) {
+
+        if (isChanging) return;
+
+        if (index < 0 || index >= destinations.length) return;
+
+        if (index === currentIndex) return;
+
+        isChanging = true;
+
+        currentIndex = index;
+
+        const destination = destinations[currentIndex];
+
+        updateDestinationContent(destination);
+
+        updateBackground(destination);
+
+        updateControls();
+
+        setTimeout(function () {
+
+            isChanging = false;
+
+        }, 1450);
+
+    }
+
+
+    /* =====================================================
+       NEXT DESTINATION
+    ===================================================== */
+
+    function nextDestination() {
+
+        const nextIndex =
+            (currentIndex + 1) % destinations.length;
+
+        showDestination(nextIndex);
+
+    }
+
+
+    /* =====================================================
+       PREVIOUS DESTINATION
+    ===================================================== */
+
+    function previousDestination() {
+
+        const previousIndex =
+            (currentIndex - 1 + destinations.length) % destinations.length;
+
+        showDestination(previousIndex);
+
+    }
+
+
+    /* =====================================================
+       AUTO SLIDER
+    ===================================================== */
+
+    function startSlider() {
+
+        clearInterval(sliderInterval);
+
+        sliderInterval = setInterval(function () {
+
+            if (!isPaused) {
+
+                nextDestination();
+
+            }
+
+        }, AUTO_SLIDE_DELAY);
+
+    }
+
+
+    /* =====================================================
+       RESTART AUTO TIMER
+    ===================================================== */
+
+    function restartSlider() {
+
+        if (!isPaused) {
+
+            startSlider();
+
+        }
+
+    }
+
+
+    /* =====================================================
+       BUTTON EVENTS
+    ===================================================== */
+
+    heroNext.addEventListener("click", function () {
+
+        nextDestination();
+
+        restartSlider();
+
+    });
+
+
+    heroPrev.addEventListener("click", function () {
+
+        previousDestination();
+
+        restartSlider();
+
+    });
+
+
+    /* =====================================================
+       PLAY / PAUSE
+    ===================================================== */
+
+    heroToggle.addEventListener("click", function () {
+
+        isPaused = !isPaused;
+
+        if (isPaused) {
+
+            heroToggleIcon.className =
+                "fa-solid fa-play text-[9px] sm:text-xs";
+
+            heroToggle.setAttribute(
+                "aria-label",
+                "Play slider"
+            );
+
+        } else {
+
+            heroToggleIcon.className =
+                "fa-solid fa-pause text-[9px] sm:text-xs";
+
+            heroToggle.setAttribute(
+                "aria-label",
+                "Pause slider"
+            );
+
+            startSlider();
+
+        }
+
+    });
+
+
+    /* =====================================================
+       INITIALIZE
+    ===================================================== */
+
+    updateControls();
+
+    startSlider();
+
+
+    /* PRELOAD SECOND IMAGE */
+
+    const preloadImage = new Image();
+
+    preloadImage.src = destinations[1].image;
+
+});
+
+</script>
+
 
 
 <style>

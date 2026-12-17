@@ -63,7 +63,7 @@ function initializeHeader(container) {
 
   const navigation = header.querySelector(".site-header__navigation");
   const mobileMenuElement = header.querySelector("#mobileMenu");
-  const callButton = header.querySelector("#headerCallButton");
+  const callButton = header.querySelectorAll("#headerCallButton a");
   let lightHeroBackground = false;
 
   function setHeaderAppearance(solid) {
@@ -76,10 +76,14 @@ function initializeHeader(container) {
       : "none";
     navigation.style.color =
       solid || lightHeroBackground ? "#374151" : "#fff";
-    callButton?.classList.toggle("text-blue-500", solid);
-    callButton?.classList.toggle("text-amber-500", !solid);
-    callButton?.classList.toggle("border-blue-500", solid);
-    callButton?.classList.toggle("border-amber-500", !solid);
+    callButton.forEach((button) => {
+      button.classList.toggle("text-blue-500", solid);
+      button.classList.toggle("hover:text-blue-700", solid);
+      button.classList.toggle("text-amber-500", !solid);
+      button.classList.toggle("hover:text-amber-400", !solid);
+      button.classList.toggle("border-blue-500", solid);
+      button.classList.toggle("border-amber-500", !solid);
+    });
     mobileMenuElement.style.backgroundColor = solid ? "#fff" : "";
     mobileMenuElement.style.color = solid ? "#374151" : "";
   }
