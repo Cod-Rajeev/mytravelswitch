@@ -82,7 +82,7 @@
                 <img
                     src="/images/logo.png"
                     alt="CSDO logo"
-                    class="block h-10 w-auto object-contain"
+                    class="block h-10 md:h-12 w-auto object-contain"
                 >
             </a>
 
@@ -91,7 +91,7 @@
                 class="hidden items-center gap-1 lg:flex bg-white/10 backdrop-blur-lg  rounded-2xl text-amber-400 gap-x-4"
                 aria-label="Main navigation"
             >
-                <a href="/" class="relative flex flex-col items-center tracking-wider  transition-colors hover:text-blue-400 hover:bg-white py-2 px-4 rounded-md">
+                <a href="/" class="relative flex flex-col items-center tracking-wider  transition-colors hover:text-blue-400 hover:bg-white py-1 px-4 rounded-md">
                     <!-- <span
                         class="inline-block h-[28px] w-[66px] shrink-0"
                         style="
@@ -101,14 +101,14 @@
                             background-repeat: no-repeat;
                         "
                     ></span> -->
-                    <img src="/images/header-icon/home.png" alt="" class="h-5 w-auto">
+                    <img src="/images/header-icon/home.png" alt="" class="h-4 w-auto">
                     Home
                 </a>
 
 
                 <!-- icon header  -->
-                 <a href="/flights.html" class="relative py-2 px-4  items-center tracking-wider  transition-colors hover:text-blue-400 hover:bg-white rounded-md flex flex-col">
-                        <img src="/images/header-icon/flights.png" alt="" class="h-5 w-auto">
+                 <a href="/flights.html" class="relative py-1 px-4  items-center tracking-wider  transition-colors hover:text-blue-400 hover:bg-white rounded-md flex flex-col">
+                        <img src="/images/header-icon/flights.png" alt="" class="h-4 w-auto">
                     <span>Flights</span>
                 </a>
 
@@ -120,8 +120,8 @@
 
                 <!-- HOTELS -->
                 <a href="/hotels.html"
-                    class="relative flex flex-col items-center tracking-wider transition-colors hover:text-blue-400 hover:bg-white py-2 px-4 rounded-md">
-                    <img src="/images/header-icon/hotels.png" alt="" class="h-5 w-auto">
+                    class="relative flex flex-col items-center tracking-wider transition-colors hover:text-blue-400 hover:bg-white py-1 px-4 rounded-md">
+                    <img src="/images/header-icon/hotels.png" alt="" class="h-4 w-auto">
                     <span>Hotels</span>
                 </a>
 
@@ -135,7 +135,7 @@
                         aria-expanded="false"
                     >
 
-                     <img src="/images/header-icon/tours.png" alt="" class="h-5 w-auto">
+                     <img src="/images/header-icon/tours.png" alt="" class="h-4 w-auto">
                          <!-- TEXT + CHEVRON SAME LINE -->
                     <span class="flex items-center gap-2">
                         Tours Packages
@@ -216,16 +216,16 @@
                 </div>
 
 
-                  <a href="/visa.html" class="relative flex flex-col items-center tracking-wider  transition-colors hover:text-blue-400 hover:bg-white py-2 px-4 rounded-md ">
-                    <img src="/images/header-icon/visa.png" alt="" class="h-5 w-auto">
+                  <a href="/visa.html" class="relative flex flex-col items-center tracking-wider  transition-colors hover:text-blue-400 hover:bg-white py-1 px-4 rounded-md ">
+                    <img src="/images/header-icon/visa.png" alt="" class="h-4 w-auto">
                     Visa
                 </a>
 
                 
               
 
-                <a href="/about-us.html" class="relative flex flex-col items-center tracking-wider  transition-colors hover:text-blue-400 py-2 px-4 hover:bg-white rounded-md ">
-                    <img src="/images/header-icon/about.png" alt="" class="h-5 w-auto">
+                <a href="/about-us.html" class="relative flex flex-col items-center tracking-wider  transition-colors hover:text-blue-400 py-1 px-4 hover:bg-white rounded-md ">
+                    <img src="/images/header-icon/about.png" alt="" class="h-4 w-auto">
                     About Us
                 </a>
             </nav>
@@ -233,7 +233,7 @@
             <!-- ACTIONS -->
             <div class="flex shrink-0 items-center gap-2 sm:gap-3">
 <!-- href="https://wa.me/919811677746?text=Hello%20MyTravelSwitch%2C%20I%20am%20interested%20in%20your%20travel%20services.%20I%20would%20like%20to%20know%20more%20about%20tour%20packages%2C%20hotel%20bookings%2C%20holiday%20destinations%2C%20and%20travel%20deals.%20Please%20share%20the%20details." -->
-                <!-- <a
+                <a
                     id="headerCallButton"
                     href="tel:+919811677746"
                     target="_blank"
@@ -245,48 +245,47 @@
 
                     <span class="whitespace-nowrap hidden md:block">+91 9811677746 </span>
                     <span class="whitespace-nowrap block md:hidden">9811677746 </span>
-                </a> -->
+                </a>
 
 
 
 
                 <!-- DESKTOP CALL BUTTONS -->
-                <div id="headerCallButton" class="hidden lg:flex shrink-0 items-center gap-2">
+                <!-- <div id="headerCallButton" class="hidden lg:flex shrink-0 items-center gap-2">
                 
-                    <!-- MOBILE NUMBER -->
+                    
                     <a
                         href="tel:+919811677746"
                         aria-label="Call Mobile Number"
-                        class="inline-flex items-center gap-2 rounded-lg px-3 py-2 text-sm font-semibold outline outline-amber-400 hover:tex"
+                        class="inline-flex items-center gap-2 rounded-lg px-3 py-2 text-sm font-semibold outline outline-amber-400 hover:tex bg-white/40 backdrop-blur-2xl"
                     >
                         <i class="fa-solid fa-phone-volume text-blue-700"></i>
                         +91 9811677746
                     </a>
                 
-                    <!-- Landlines  -->
-                     <div class="flex flex-col text-amber-400 gap-1 px-2">
-                        <!-- LANDLINE 1 -->
+                     <div class="flex  text-amber-400 gap-1 px-2">
+                        
                     <a
                         href="tel:01141431212"
                         aria-label="Call Landline 1"
-                        class="text-sm "
+                        class="text-sm bg-white/40 backdrop-blur-2xl rounded-md p-1 px-2"
                     >
                         <span class=" text-blue-700">&#9742;</span>
                         011-41431212
                     </a>
                 
-                    <!-- LANDLINE 2 -->
+                    
                     <a
                         href="tel:01140363066"
                         aria-label="Call Landline 2"
-                        class="text-sm"
+                        class="text-sm bg-white/40 backdrop-blur-2xl rounded-md p-1 px-2 "
                     >
                     <span class=" text-blue-700">&#9742;</span>
                         011-40363066
                     </a>
                      </div>
                 
-                </div>
+                </div> -->
 
                 <!-- MOBILE HAMBURGER -->
                 <button
