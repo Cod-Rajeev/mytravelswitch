@@ -929,6 +929,24 @@
   .max-h-0 {
     max-height: 0px;
   }
+  .max-h-2 {
+    max-height: calc(var(--spacing) * 2);
+  }
+  .max-h-200 {
+    max-height: calc(var(--spacing) * 200);
+  }
+  .max-h-\[00px\] {
+    max-height: 00px;
+  }
+  .max-h-\[200px\] {
+    max-height: 200px;
+  }
+  .max-h-\[400px\] {
+    max-height: 400px;
+  }
+  .max-h-\[500px\] {
+    max-height: 500px;
+  }
   .max-h-\[510px\] {
     max-height: 510px;
   }
