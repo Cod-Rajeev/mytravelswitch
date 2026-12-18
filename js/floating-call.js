@@ -7,7 +7,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const widget = document.createElement("div");
 
   widget.id = "floatingCallWidget";
-  widget.className = "fixed right-4 top-[18%] z-[9999] flex flex-col items-end";
+  widget.className = "fixed right-4 top-[12%] z-[9999] flex flex-col items-end";
 
   widget.innerHTML = `
 
