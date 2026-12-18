@@ -119,6 +119,10 @@ function initializeHeader(container) {
       hero.querySelectorAll(".absolute.inset-0"),
     ).filter((element) => element.textContent.trim());
 
+    flowingHeroImages.forEach((image) => {
+      image.addEventListener("load", updateHeroLayout, { once: true });
+    });
+
     return () => {
       const headerHeight = navigation.offsetHeight;
       const previousPaddingTop = hero.style.paddingTop;
